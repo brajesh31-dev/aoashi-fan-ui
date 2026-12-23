@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/aoashi-field-stripes",
+  "version": "0.1.0",
+  "description": "Generate a decorative field-stripe preview using stripe count and direction.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "field-stripes.css",
+    "field-stripes.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/aoashi-fan-ui.git",
+    "directory": "field-stripes"
+  }
+}
