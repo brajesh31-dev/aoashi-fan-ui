@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/aoashi-team-poster",
+  "version": "0.1.0",
+  "description": "Compose a fictional sporting poster with live title, date, contrast and layout choices.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "team-poster.css",
+    "team-poster.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/aoashi-fan-ui.git",
+    "directory": "team-poster"
+  }
+}
