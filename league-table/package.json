@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/aoashi-league-table",
+  "version": "0.1.0",
+  "description": "Sort an imaginary league by points, goals, alphabetical order or goal difference.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "league-table.css",
+    "league-table.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/aoashi-fan-ui.git",
+    "directory": "league-table"
+  }
+}
