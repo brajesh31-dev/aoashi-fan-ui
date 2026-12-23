@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/aoashi-highlight-arrangement",
+  "version": "0.1.0",
+  "description": "Arrange fictional match-event cards in reading order, move cards up or down and undo changes.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "highlight-arrangement.css",
+    "highlight-arrangement.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/aoashi-fan-ui.git",
+    "directory": "highlight-arrangement"
+  }
+}
