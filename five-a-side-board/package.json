@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/aoashi-five-a-side-board",
+  "version": "0.1.0",
+  "description": "Select illustrated squad members, swap positions on a five-a-side field, change formation and undo each tactical board edit. Fictional local board.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "five-a-side-board.css",
+    "five-a-side-board.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/aoashi-fan-ui.git",
+    "directory": "five-a-side-board"
+  }
+}
