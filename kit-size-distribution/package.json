@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/aoashi-kit-size-distribution",
+  "version": "0.1.0",
+  "description": "Adjust counts for imaginary jersey sizes and visualize proportional bars.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "kit-size-distribution.css",
+    "kit-size-distribution.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/aoashi-fan-ui.git",
+    "directory": "kit-size-distribution"
+  }
+}
