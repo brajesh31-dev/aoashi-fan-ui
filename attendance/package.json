@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/aoashi-attendance",
+  "version": "0.1.0",
+  "description": "Mark the attendance of fictional squad members and report the total.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "attendance.css",
+    "attendance.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/aoashi-fan-ui.git",
+    "directory": "attendance"
+  }
+}
