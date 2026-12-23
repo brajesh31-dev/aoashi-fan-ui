@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/aoashi-club-budget",
+  "version": "0.1.0",
+  "description": "Allocate fictional tokens to three club categories and flag an over-budget plan. No actual transactions.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "club-budget.css",
+    "club-budget.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/aoashi-fan-ui.git",
+    "directory": "club-budget"
+  }
+}
