@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/aoashi-substitution-queue",
+  "version": "0.1.0",
+  "description": "Queue fictional substitutions by player, prioritize a queued name, and complete the first entry.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "substitution-queue.css",
+    "substitution-queue.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/aoashi-fan-ui.git",
+    "directory": "substitution-queue"
+  }
+}
