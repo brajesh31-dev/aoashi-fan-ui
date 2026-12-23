@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/aoashi-scoreboard",
+  "version": "0.1.0",
+  "description": "Manage fictional home and away goals, undo a scoring entry and reset the board.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "scoreboard.css",
+    "scoreboard.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/aoashi-fan-ui.git",
+    "directory": "scoreboard"
+  }
+}
