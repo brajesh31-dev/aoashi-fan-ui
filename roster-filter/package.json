@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/aoashi-roster-filter",
+  "version": "0.1.0",
+  "description": "Filter fictional squad members by position and name, showing the matching player count.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "roster-filter.css",
+    "roster-filter.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/aoashi-fan-ui.git",
+    "directory": "roster-filter"
+  }
+}
