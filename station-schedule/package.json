@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/aoashi-station-schedule",
+  "version": "0.1.0",
+  "description": "Schedule imaginary club stations into separate slots; prevent duplicate assignments.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "station-schedule.css",
+    "station-schedule.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/aoashi-fan-ui.git",
+    "directory": "station-schedule"
+  }
+}
