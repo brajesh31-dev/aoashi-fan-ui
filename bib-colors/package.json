@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/aoashi-bib-colors",
+  "version": "0.1.0",
+  "description": "Customize two contrasting fictional team bibs and detect matching colors.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "bib-colors.css",
+    "bib-colors.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/aoashi-fan-ui.git",
+    "directory": "bib-colors"
+  }
+}
