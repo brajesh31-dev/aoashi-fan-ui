@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/aoashi-club-journal",
+  "version": "0.1.0",
+  "description": "Save dated fictional team journal entries, sort and remove entries, and export an independent JSON archive.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "club-journal.css",
+    "club-journal.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/aoashi-fan-ui.git",
+    "directory": "club-journal"
+  }
+}
