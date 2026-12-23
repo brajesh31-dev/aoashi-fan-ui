@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/aoashi-match-clock",
+  "version": "0.1.0",
+  "description": "Run or pause a local elapsed-time clock, add a manual minute and reset.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "match-clock.css",
+    "match-clock.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/aoashi-fan-ui.git",
+    "directory": "match-clock"
+  }
+}
