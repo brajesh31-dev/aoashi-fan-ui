@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/aoashi-rest-table",
+  "version": "0.1.0",
+  "description": "Arrange sample bottle stations among labeled club tables without duplicate table assignment. Logistics only.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "rest-table.css",
+    "rest-table.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/aoashi-fan-ui.git",
+    "directory": "rest-table"
+  }
+}
