@@ -1,0 +1,51 @@
+{
+  "name": "@brajesh31-dev/aoashi-fan-ui",
+  "version": "0.1.0",
+  "description": "25 original functional soccer club program controls inspired by Aoashi.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "art",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "five-a-side-board",
+    "roster-filter",
+    "role-tally",
+    "substitution-queue",
+    "station-schedule",
+    "passing-grid",
+    "bib-colors",
+    "scoreboard",
+    "match-clock",
+    "fixture-calendar",
+    "league-table",
+    "points-calculator",
+    "match-notes",
+    "attendance",
+    "equipment-inventory",
+    "rest-table",
+    "kit-size-distribution",
+    "travel-packing",
+    "club-budget",
+    "team-poster",
+    "field-stripes",
+    "badge-pattern",
+    "highlight-arrangement",
+    "soccer-memory",
+    "club-journal"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/aoashi-fan-ui.git"
+  },
+  "keywords": [
+    "anime",
+    "fan-ui",
+    "soccer",
+    "football",
+    "accessibility"
+  ]
+}
