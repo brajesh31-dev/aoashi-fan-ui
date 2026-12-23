@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/aoashi-soccer-memory",
+  "version": "0.1.0",
+  "description": "Match four paired soccer symbols in a keyboard-friendly card game, counting attempts and preserving matches.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "soccer-memory.css",
+    "soccer-memory.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/aoashi-fan-ui.git",
+    "directory": "soccer-memory"
+  }
+}
