@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/aoashi-fixture-calendar",
+  "version": "0.1.0",
+  "description": "Add a sample fixture with a date and opponent, keep the schedule chronologically sorted, and reject duplicates.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "fixture-calendar.css",
+    "fixture-calendar.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/aoashi-fan-ui.git",
+    "directory": "fixture-calendar"
+  }
+}
