@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/aoashi-match-notes",
+  "version": "0.1.0",
+  "description": "Edit fictional match observations in three categories and download a complete local note card.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "match-notes.css",
+    "match-notes.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/aoashi-fan-ui.git",
+    "directory": "match-notes"
+  }
+}
