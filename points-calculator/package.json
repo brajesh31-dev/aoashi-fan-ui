@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/aoashi-points-calculator",
+  "version": "0.1.0",
+  "description": "Calculate league points using sample wins, draws and losses with whole-number validation.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "points-calculator.css",
+    "points-calculator.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/aoashi-fan-ui.git",
+    "directory": "points-calculator"
+  }
+}
