@@ -1,0 +1,24 @@
+{
+  "component": "rest-table",
+  "title": "Rest Table",
+  "description": "Assign four fictional bottles each to Gate and Bench.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#place"
+    },
+    {
+      "kind": "value",
+      "selector": "#table",
+      "value": "Bench"
+    },
+    {
+      "kind": "click",
+      "selector": "#place"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "8 BOTTLES"
+  }
+}
