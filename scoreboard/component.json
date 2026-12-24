@@ -1,0 +1,18 @@
+{
+  "slug": "scoreboard",
+  "title": "Scoreboard",
+  "category": "Matchday",
+  "description": "Manage fictional home and away goals, undo a scoring entry and reset the board.",
+  "package": "@brajesh31-dev/aoashi-scoreboard",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "scoreboard.css",
+  "script": "scoreboard.js",
+  "art": "assets/scoreboard.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
