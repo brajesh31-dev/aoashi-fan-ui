@@ -1,0 +1,21 @@
+{
+  "summary": "0 QUEUED",
+  "status": "",
+  "controls": {
+    "reserve": {
+      "value": "Ren",
+      "checked": null,
+      "disabled": false
+    },
+    "add": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "complete": {
+      "value": "",
+      "checked": null,
+      "disabled": true
+    }
+  }
+}
