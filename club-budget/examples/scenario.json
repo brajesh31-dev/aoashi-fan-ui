@@ -1,0 +1,16 @@
+{
+  "component": "club-budget",
+  "title": "Club Budget",
+  "description": "Increase sample gear allocation beyond available fictional tokens.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#gear",
+      "value": "80"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "OVER BUDGET"
+  }
+}
