@@ -1,0 +1,19 @@
+{
+  "component": "attendance",
+  "title": "Attendance",
+  "description": "Mark one player then all five fictional names.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#list input:first-of-type"
+    },
+    {
+      "kind": "click",
+      "selector": "#all"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "5/5 PRESENT"
+  }
+}
