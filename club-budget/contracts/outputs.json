@@ -1,0 +1,25 @@
+{
+  "component": "club-budget",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "role": null
+    },
+    {
+      "id": "balance",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "allocation",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "role": "status"
+    }
+  ]
+}
