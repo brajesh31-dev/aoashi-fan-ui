@@ -1,0 +1,46 @@
+{
+  "component": "badge-pattern",
+  "controls": [
+    {
+      "id": "thread",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Thread",
+      "value": "1",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "1",
+          "label": "Gold"
+        },
+        {
+          "value": "2",
+          "label": "Indigo"
+        },
+        {
+          "value": "0",
+          "label": "Erase"
+        }
+      ]
+    },
+    {
+      "id": "clear",
+      "tag": "button",
+      "type": "submit",
+      "label": "Clear badge",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
