@@ -1,0 +1,36 @@
+{
+  "component": "league-table",
+  "controls": [
+    {
+      "id": "sort",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Sort by",
+      "value": "pts",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "pts",
+          "label": "Points"
+        },
+        {
+          "value": "gf",
+          "label": "Goals"
+        },
+        {
+          "value": "gd",
+          "label": "Goal difference"
+        },
+        {
+          "value": "name",
+          "label": "Club name"
+        }
+      ]
+    }
+  ]
+}
