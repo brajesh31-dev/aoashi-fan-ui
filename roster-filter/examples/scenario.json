@@ -1,0 +1,21 @@
+{
+  "component": "roster-filter",
+  "title": "Roster Filter",
+  "description": "Filter defenders by name Ashito.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#role",
+      "value": "Defender"
+    },
+    {
+      "kind": "value",
+      "selector": "#search",
+      "value": "Ashito"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 PLAYERS"
+  }
+}
