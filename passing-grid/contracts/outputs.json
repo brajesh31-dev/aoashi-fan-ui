@@ -1,0 +1,25 @@
+{
+  "component": "passing-grid",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "role": null
+    },
+    {
+      "id": "pitch",
+      "tag": "svg",
+      "role": null
+    },
+    {
+      "id": "nodes",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "role": "status"
+    }
+  ]
+}
