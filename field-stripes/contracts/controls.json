@@ -1,0 +1,42 @@
+{
+  "component": "field-stripes",
+  "controls": [
+    {
+      "id": "count",
+      "tag": "input",
+      "type": "range",
+      "label": "Stripes",
+      "value": "6",
+      "checked": null,
+      "disabled": false,
+      "min": "2",
+      "max": "12",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "dir",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Direction",
+      "value": "h",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "h",
+          "label": "Horizontal"
+        },
+        {
+          "value": "v",
+          "label": "Vertical"
+        }
+      ]
+    }
+  ]
+}
