@@ -1,0 +1,18 @@
+{
+  "slug": "equipment-inventory",
+  "title": "Equipment Inventory",
+  "category": "Clubhouse",
+  "description": "Track fictional available and reserved equipment, with stock limits.",
+  "package": "@brajesh31-dev/aoashi-equipment-inventory",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "equipment-inventory.css",
+  "script": "equipment-inventory.js",
+  "art": "assets/equipment-inventory.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
