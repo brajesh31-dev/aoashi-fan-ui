@@ -1,0 +1,11 @@
+{
+  "summary": "SORTED BY PTS",
+  "status": "",
+  "controls": {
+    "sort": {
+      "value": "pts",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
