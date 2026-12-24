@@ -1,0 +1,25 @@
+{
+  "component": "points-calculator",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "role": null
+    },
+    {
+      "id": "points",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "played",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "role": "status"
+    }
+  ]
+}
