@@ -1,0 +1,54 @@
+{
+  "component": "roster-filter",
+  "controls": [
+    {
+      "id": "search",
+      "tag": "input",
+      "type": "search",
+      "label": "Player search",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "role",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Role",
+      "value": "All",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "All",
+          "label": "All"
+        },
+        {
+          "value": "Keeper",
+          "label": "Keeper"
+        },
+        {
+          "value": "Defender",
+          "label": "Defender"
+        },
+        {
+          "value": "Midfielder",
+          "label": "Midfielder"
+        },
+        {
+          "value": "Forward",
+          "label": "Forward"
+        }
+      ]
+    }
+  ]
+}
