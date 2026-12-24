@@ -1,0 +1,16 @@
+{
+  "summary": "6 PLAYERS",
+  "status": "",
+  "controls": {
+    "search": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "role": {
+      "value": "All",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
