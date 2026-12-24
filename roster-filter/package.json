@@ -9,11 +9,19 @@
     "roster-filter.js",
     "assets",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "component.json",
+    "contracts",
+    "types",
+    "design",
+    "docs",
+    "examples",
+    "tests"
   ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/brajesh31-dev/aoashi-fan-ui.git",
     "directory": "roster-filter"
-  }
+  },
+  "private": true
 }
