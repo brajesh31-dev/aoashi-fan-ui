@@ -1,0 +1,18 @@
+{
+  "slug": "points-calculator",
+  "title": "Points Calculator",
+  "category": "Matchday",
+  "description": "Calculate league points using sample wins, draws and losses with whole-number validation.",
+  "package": "@brajesh31-dev/aoashi-points-calculator",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "points-calculator.css",
+  "script": "points-calculator.js",
+  "art": "assets/points-calculator.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
