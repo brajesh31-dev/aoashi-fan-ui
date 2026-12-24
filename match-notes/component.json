@@ -1,0 +1,18 @@
+{
+  "slug": "match-notes",
+  "title": "Match Notes",
+  "category": "Matchday",
+  "description": "Edit fictional match observations in three categories and download a complete local note card.",
+  "package": "@brajesh31-dev/aoashi-match-notes",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "match-notes.css",
+  "script": "match-notes.js",
+  "art": "assets/match-notes.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
