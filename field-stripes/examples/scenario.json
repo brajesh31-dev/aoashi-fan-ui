@@ -1,0 +1,21 @@
+{
+  "component": "field-stripes",
+  "title": "Field Stripes",
+  "description": "Draw eight vertical alternating decorative stripes.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#count",
+      "value": "8"
+    },
+    {
+      "kind": "value",
+      "selector": "#dir",
+      "value": "v"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "8 STRIPES · VERTICAL"
+  }
+}
