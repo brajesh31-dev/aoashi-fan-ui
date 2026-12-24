@@ -1,0 +1,16 @@
+{
+  "summary": "0/25 STITCHES",
+  "status": "",
+  "controls": {
+    "thread": {
+      "value": "1",
+      "checked": null,
+      "disabled": false
+    },
+    "clear": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
