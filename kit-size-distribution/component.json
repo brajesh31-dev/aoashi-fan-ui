@@ -1,0 +1,18 @@
+{
+  "slug": "kit-size-distribution",
+  "title": "Kit Size Distribution",
+  "category": "Clubhouse",
+  "description": "Adjust counts for imaginary jersey sizes and visualize proportional bars.",
+  "package": "@brajesh31-dev/aoashi-kit-size-distribution",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "kit-size-distribution.css",
+  "script": "kit-size-distribution.js",
+  "art": "assets/kit-size-distribution.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
