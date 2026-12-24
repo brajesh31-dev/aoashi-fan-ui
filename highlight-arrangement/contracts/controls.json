@@ -1,0 +1,19 @@
+{
+  "component": "highlight-arrangement",
+  "controls": [
+    {
+      "id": "undo",
+      "tag": "button",
+      "type": "submit",
+      "label": "Undo order",
+      "value": "",
+      "checked": null,
+      "disabled": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
