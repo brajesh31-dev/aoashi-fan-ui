@@ -1,0 +1,16 @@
+{
+  "component": "bib-colors",
+  "title": "Bib Colors",
+  "description": "Set home color equal to away color and inspect warning.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#a",
+      "value": "#365183"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "MATCHING COLORS"
+  }
+}
