@@ -1,0 +1,21 @@
+{
+  "component": "team-poster",
+  "title": "Team Poster",
+  "description": "Edit title and switch decorative poster theme to Night.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#title",
+      "value": "Friendly Cup"
+    },
+    {
+      "kind": "value",
+      "selector": "#style",
+      "value": "Night"
+    }
+  ],
+  "expected": {
+    "selector": "#title-out",
+    "text": "Friendly Cup"
+  }
+}
