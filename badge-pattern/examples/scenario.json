@@ -1,0 +1,24 @@
+{
+  "component": "badge-pattern",
+  "title": "Badge Pattern",
+  "description": "Apply two colors to first two stitches.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "[aria-label=\"Stitch 1 empty\"]"
+    },
+    {
+      "kind": "value",
+      "selector": "#thread",
+      "value": "2"
+    },
+    {
+      "kind": "click",
+      "selector": "[aria-label=\"Stitch 2 empty\"]"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "2/25 STITCHES"
+  }
+}
