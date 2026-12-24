@@ -1,0 +1,19 @@
+{
+  "component": "passing-grid",
+  "title": "Passing Grid",
+  "description": "Join two decorative field points.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#nodes button:nth-child(1)"
+    },
+    {
+      "kind": "click",
+      "selector": "#nodes button:nth-child(4)"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 LINKS"
+  }
+}
