@@ -1,0 +1,36 @@
+{
+  "component": "substitution-queue",
+  "title": "Substitution Queue",
+  "description": "Reject a duplicate Ren, prioritize Hiro and complete the front item.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#add"
+    },
+    {
+      "kind": "click",
+      "selector": "#add"
+    },
+    {
+      "kind": "value",
+      "selector": "#reserve",
+      "value": "Hiro"
+    },
+    {
+      "kind": "click",
+      "selector": "#add"
+    },
+    {
+      "kind": "click",
+      "selector": "[id=\"queue\"] .row:nth-child(2) button"
+    },
+    {
+      "kind": "click",
+      "selector": "#complete"
+    }
+  ],
+  "expected": {
+    "selector": "#status",
+    "text": "Hiro completed"
+  }
+}
