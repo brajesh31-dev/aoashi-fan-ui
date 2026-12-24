@@ -1,0 +1,18 @@
+{
+  "slug": "team-poster",
+  "title": "Team Poster",
+  "category": "Design",
+  "description": "Compose a fictional sporting poster with live title, date, contrast and layout choices.",
+  "package": "@brajesh31-dev/aoashi-team-poster",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "team-poster.css",
+  "script": "team-poster.js",
+  "art": "assets/team-poster.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
