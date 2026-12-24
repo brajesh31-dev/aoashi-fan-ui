@@ -1,0 +1,16 @@
+{
+  "component": "match-notes",
+  "title": "Match Notes",
+  "description": "Clear title and inspect missing-title status.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#title",
+      "value": ""
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "ADD TITLE"
+  }
+}
