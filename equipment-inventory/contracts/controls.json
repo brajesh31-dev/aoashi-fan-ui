@@ -1,0 +1,60 @@
+{
+  "component": "equipment-inventory",
+  "controls": [
+    {
+      "id": "item",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Equipment",
+      "value": "Ball",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Ball",
+          "label": "Ball"
+        },
+        {
+          "value": "Cone",
+          "label": "Cone"
+        },
+        {
+          "value": "Bib",
+          "label": "Bib"
+        }
+      ]
+    },
+    {
+      "id": "issue",
+      "tag": "button",
+      "type": "submit",
+      "label": "Reserve one",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "return",
+      "tag": "button",
+      "type": "submit",
+      "label": "Return one",
+      "value": "",
+      "checked": null,
+      "disabled": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
