@@ -1,0 +1,16 @@
+{
+  "summary": "6 STRIPES · HORIZONTAL",
+  "status": "",
+  "controls": {
+    "count": {
+      "value": "6",
+      "checked": null,
+      "disabled": false
+    },
+    "dir": {
+      "value": "h",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
