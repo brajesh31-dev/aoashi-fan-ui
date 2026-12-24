@@ -1,0 +1,21 @@
+{
+  "summary": "0 ENTRIES",
+  "status": "",
+  "controls": {
+    "note": {
+      "value": "Team spirit",
+      "checked": null,
+      "disabled": false
+    },
+    "save": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "export": {
+      "value": "",
+      "checked": null,
+      "disabled": true
+    }
+  }
+}
