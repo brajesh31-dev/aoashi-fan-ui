@@ -1,0 +1,18 @@
+{
+  "slug": "station-schedule",
+  "title": "Station Schedule",
+  "category": "Team",
+  "description": "Schedule imaginary club stations into separate slots; prevent duplicate assignments.",
+  "package": "@brajesh31-dev/aoashi-station-schedule",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "station-schedule.css",
+  "script": "station-schedule.js",
+  "art": "assets/station-schedule.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
