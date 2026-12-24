@@ -1,0 +1,21 @@
+{
+  "summary": "VALID",
+  "status": "",
+  "controls": {
+    "wins": {
+      "value": "3",
+      "checked": null,
+      "disabled": false
+    },
+    "draws": {
+      "value": "2",
+      "checked": null,
+      "disabled": false
+    },
+    "losses": {
+      "value": "1",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
