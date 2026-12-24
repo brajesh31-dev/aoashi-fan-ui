@@ -1,0 +1,60 @@
+{
+  "component": "substitution-queue",
+  "controls": [
+    {
+      "id": "reserve",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Reserve",
+      "value": "Ren",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Ren",
+          "label": "Ren"
+        },
+        {
+          "value": "Hiro",
+          "label": "Hiro"
+        },
+        {
+          "value": "Jin",
+          "label": "Jin"
+        }
+      ]
+    },
+    {
+      "id": "add",
+      "tag": "button",
+      "type": "submit",
+      "label": "Queue player",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "complete",
+      "tag": "button",
+      "type": "submit",
+      "label": "Complete first",
+      "value": "",
+      "checked": null,
+      "disabled": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
