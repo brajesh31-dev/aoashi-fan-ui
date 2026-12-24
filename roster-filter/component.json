@@ -1,0 +1,18 @@
+{
+  "slug": "roster-filter",
+  "title": "Roster Filter",
+  "category": "Team",
+  "description": "Filter fictional squad members by position and name, showing the matching player count.",
+  "package": "@brajesh31-dev/aoashi-roster-filter",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "roster-filter.css",
+  "script": "roster-filter.js",
+  "art": "assets/roster-filter.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
