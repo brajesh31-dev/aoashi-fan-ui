@@ -1,0 +1,18 @@
+{
+  "slug": "highlight-arrangement",
+  "title": "Highlight Arrangement",
+  "category": "Design",
+  "description": "Arrange fictional match-event cards in reading order, move cards up or down and undo changes.",
+  "package": "@brajesh31-dev/aoashi-highlight-arrangement",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "highlight-arrangement.css",
+  "script": "highlight-arrangement.js",
+  "art": "assets/highlight-arrangement.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
