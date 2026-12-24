@@ -1,0 +1,61 @@
+{
+  "component": "club-budget",
+  "controls": [
+    {
+      "id": "budget",
+      "tag": "input",
+      "type": "number",
+      "label": "Budget tokens",
+      "value": "100",
+      "checked": null,
+      "disabled": false,
+      "min": "0",
+      "max": "500",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "gear",
+      "tag": "input",
+      "type": "number",
+      "label": "Equipment",
+      "value": "25",
+      "checked": null,
+      "disabled": false,
+      "min": "0",
+      "max": "500",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "travel",
+      "tag": "input",
+      "type": "number",
+      "label": "Travel",
+      "value": "30",
+      "checked": null,
+      "disabled": false,
+      "min": "0",
+      "max": "500",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "print",
+      "tag": "input",
+      "type": "number",
+      "label": "Printing",
+      "value": "15",
+      "checked": null,
+      "disabled": false,
+      "min": "0",
+      "max": "500",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
