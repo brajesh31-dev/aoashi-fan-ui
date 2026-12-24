@@ -1,0 +1,19 @@
+{
+  "component": "role-tally",
+  "title": "Role Tally",
+  "description": "Transfer a fictional Defence slot to Attack.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#roles .row:nth-child(2) button:first-of-type"
+    },
+    {
+      "kind": "click",
+      "selector": "#roles .row:nth-child(4) button:nth-of-type(2)"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "5/5 SLOTS"
+  }
+}
