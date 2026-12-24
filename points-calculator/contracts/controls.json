@@ -1,0 +1,47 @@
+{
+  "component": "points-calculator",
+  "controls": [
+    {
+      "id": "wins",
+      "tag": "input",
+      "type": "number",
+      "label": "Wins",
+      "value": "3",
+      "checked": null,
+      "disabled": false,
+      "min": "0",
+      "max": "90",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "draws",
+      "tag": "input",
+      "type": "number",
+      "label": "Draws",
+      "value": "2",
+      "checked": null,
+      "disabled": false,
+      "min": "0",
+      "max": "90",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "losses",
+      "tag": "input",
+      "type": "number",
+      "label": "Losses",
+      "value": "1",
+      "checked": null,
+      "disabled": false,
+      "min": "0",
+      "max": "90",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
