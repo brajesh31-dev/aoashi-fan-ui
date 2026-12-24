@@ -1,0 +1,26 @@
+{
+  "summary": "0 GOALS",
+  "status": "",
+  "controls": {
+    "home": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "away": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "undo": {
+      "value": "",
+      "checked": null,
+      "disabled": true
+    },
+    "reset": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
