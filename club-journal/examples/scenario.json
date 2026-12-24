@@ -1,0 +1,20 @@
+{
+  "component": "club-journal",
+  "title": "Club Journal",
+  "description": "Save prefilled Team spirit note for sample date.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#date",
+      "value": "2026-12-24"
+    },
+    {
+      "kind": "click",
+      "selector": "#save"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 ENTRIES"
+  }
+}
