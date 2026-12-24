@@ -1,0 +1,15 @@
+{
+  "component": "equipment-inventory",
+  "title": "Equipment Inventory",
+  "description": "Issue one of the four sample balls.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#issue"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "16 AVAILABLE"
+  }
+}
