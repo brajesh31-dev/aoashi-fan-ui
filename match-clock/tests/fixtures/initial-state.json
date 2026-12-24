@@ -1,0 +1,26 @@
+{
+  "summary": "PAUSED",
+  "status": "",
+  "controls": {
+    "start": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "pause": {
+      "value": "",
+      "checked": null,
+      "disabled": true
+    },
+    "minute": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "reset": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
