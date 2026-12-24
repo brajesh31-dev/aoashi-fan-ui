@@ -1,0 +1,26 @@
+{
+  "summary": "WITHIN BUDGET",
+  "status": "",
+  "controls": {
+    "budget": {
+      "value": "100",
+      "checked": null,
+      "disabled": false
+    },
+    "gear": {
+      "value": "25",
+      "checked": null,
+      "disabled": false
+    },
+    "travel": {
+      "value": "30",
+      "checked": null,
+      "disabled": false
+    },
+    "print": {
+      "value": "15",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
