@@ -1,0 +1,47 @@
+{
+  "component": "bib-colors",
+  "controls": [
+    {
+      "id": "a",
+      "tag": "input",
+      "type": "color",
+      "label": "Team A",
+      "value": "#ffdb62",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "b",
+      "tag": "input",
+      "type": "color",
+      "label": "Team B",
+      "value": "#365183",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "swap",
+      "tag": "button",
+      "type": "submit",
+      "label": "Swap colors",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
