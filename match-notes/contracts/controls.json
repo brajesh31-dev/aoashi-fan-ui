@@ -1,0 +1,61 @@
+{
+  "component": "match-notes",
+  "controls": [
+    {
+      "id": "title",
+      "tag": "input",
+      "type": "text",
+      "label": "Title",
+      "value": "Friendly match",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "high",
+      "tag": "textarea",
+      "type": "textarea",
+      "label": "Highlights",
+      "value": "Teamwork",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "next",
+      "tag": "textarea",
+      "type": "textarea",
+      "label": "Next discussion",
+      "value": "Communication",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "export",
+      "tag": "button",
+      "type": "submit",
+      "label": "Export card",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
