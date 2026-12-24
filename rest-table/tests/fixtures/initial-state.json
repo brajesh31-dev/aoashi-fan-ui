@@ -1,0 +1,21 @@
+{
+  "summary": "0 BOTTLES",
+  "status": "",
+  "controls": {
+    "table": {
+      "value": "Gate",
+      "checked": null,
+      "disabled": false
+    },
+    "count": {
+      "value": "4",
+      "checked": null,
+      "disabled": false
+    },
+    "place": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
