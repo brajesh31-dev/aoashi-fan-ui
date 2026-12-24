@@ -1,0 +1,16 @@
+{
+  "summary": "POSTER READY",
+  "status": "",
+  "controls": {
+    "title": {
+      "value": "Match Day",
+      "checked": null,
+      "disabled": false
+    },
+    "style": {
+      "value": "Classic",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
