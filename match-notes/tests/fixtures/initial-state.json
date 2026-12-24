@@ -1,0 +1,26 @@
+{
+  "summary": "NOTE READY",
+  "status": "",
+  "controls": {
+    "title": {
+      "value": "Friendly match",
+      "checked": null,
+      "disabled": false
+    },
+    "high": {
+      "value": "Teamwork",
+      "checked": null,
+      "disabled": false
+    },
+    "next": {
+      "value": "Communication",
+      "checked": null,
+      "disabled": false
+    },
+    "export": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
