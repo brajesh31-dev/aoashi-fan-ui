@@ -1,0 +1,18 @@
+{
+  "slug": "five-a-side-board",
+  "title": "Five-a-side Board",
+  "category": "Team",
+  "description": "Select illustrated squad members, swap positions on a five-a-side field, change formation and undo each tactical board edit. Fictional local board.",
+  "package": "@brajesh31-dev/aoashi-five-a-side-board",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "five-a-side-board.css",
+  "script": "five-a-side-board.js",
+  "art": "assets/five-a-side-board.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
