@@ -1,0 +1,16 @@
+{
+  "component": "league-table",
+  "title": "League Table",
+  "description": "Sort fictional clubs descending by goals for.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#sort",
+      "value": "gf"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "SORTED BY GF"
+  }
+}
