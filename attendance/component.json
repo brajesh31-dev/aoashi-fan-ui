@@ -1,0 +1,18 @@
+{
+  "slug": "attendance",
+  "title": "Attendance",
+  "category": "Clubhouse",
+  "description": "Mark the attendance of fictional squad members and report the total.",
+  "package": "@brajesh31-dev/aoashi-attendance",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "attendance.css",
+  "script": "attendance.js",
+  "art": "assets/attendance.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
