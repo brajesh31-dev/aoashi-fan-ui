@@ -1,0 +1,24 @@
+{
+  "component": "five-a-side-board",
+  "title": "Five-a-side Board",
+  "description": "Swap Yuma into Keeper and choose box formation while retaining five unique identities.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "[aria-label=\"Select Yuma\"]"
+    },
+    {
+      "kind": "click",
+      "selector": "#assign"
+    },
+    {
+      "kind": "value",
+      "selector": "#shape",
+      "value": "box"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "5/5 UNIQUE · BOX"
+  }
+}
