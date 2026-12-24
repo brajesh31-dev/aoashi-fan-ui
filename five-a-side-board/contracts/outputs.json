@@ -1,0 +1,25 @@
+{
+  "component": "five-a-side-board",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "role": null
+    },
+    {
+      "id": "squad",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "field",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "role": "status"
+    }
+  ]
+}
