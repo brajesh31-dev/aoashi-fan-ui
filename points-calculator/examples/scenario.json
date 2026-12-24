@@ -1,0 +1,16 @@
+{
+  "component": "points-calculator",
+  "title": "Points Calculator",
+  "description": "Change wins to four while retaining two draws.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#wins",
+      "value": "4"
+    }
+  ],
+  "expected": {
+    "selector": "#points",
+    "text": "14 points"
+  }
+}
