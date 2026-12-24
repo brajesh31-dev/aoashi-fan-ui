@@ -1,0 +1,18 @@
+{
+  "slug": "soccer-memory",
+  "title": "Soccer Memory",
+  "category": "Design",
+  "description": "Match four paired soccer symbols in a keyboard-friendly card game, counting attempts and preserving matches.",
+  "package": "@brajesh31-dev/aoashi-soccer-memory",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "soccer-memory.css",
+  "script": "soccer-memory.js",
+  "art": "assets/soccer-memory.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
