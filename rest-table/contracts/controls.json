@@ -1,0 +1,60 @@
+{
+  "component": "rest-table",
+  "controls": [
+    {
+      "id": "table",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Table",
+      "value": "Gate",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Gate",
+          "label": "Gate"
+        },
+        {
+          "value": "Bench",
+          "label": "Bench"
+        },
+        {
+          "value": "Clubhouse",
+          "label": "Clubhouse"
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "tag": "input",
+      "type": "number",
+      "label": "Bottles to place",
+      "value": "4",
+      "checked": null,
+      "disabled": false,
+      "min": "0",
+      "max": "30",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "place",
+      "tag": "button",
+      "type": "submit",
+      "label": "Set quantity",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
