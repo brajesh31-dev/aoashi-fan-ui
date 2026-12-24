@@ -1,0 +1,18 @@
+{
+  "slug": "substitution-queue",
+  "title": "Substitution Queue",
+  "category": "Team",
+  "description": "Queue fictional substitutions by player, prioritize a queued name, and complete the first entry.",
+  "package": "@brajesh31-dev/aoashi-substitution-queue",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "substitution-queue.css",
+  "script": "substitution-queue.js",
+  "art": "assets/substitution-queue.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
