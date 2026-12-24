@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/aoashi-badge-pattern",
   "version": "0.1.0",
-  "description": "Build an abstract 5\u00d75 pixel stitch badge from two original decorative colors and clear the design.",
+  "description": "Build an abstract 5×5 pixel stitch badge from two original decorative colors and clear the design.",
   "license": "MIT",
   "files": [
     "index.html",
@@ -9,11 +9,19 @@
     "badge-pattern.js",
     "assets",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "component.json",
+    "contracts",
+    "types",
+    "design",
+    "docs",
+    "examples",
+    "tests"
   ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/brajesh31-dev/aoashi-fan-ui.git",
     "directory": "badge-pattern"
-  }
+  },
+  "private": true
 }
