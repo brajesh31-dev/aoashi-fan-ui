@@ -1,0 +1,21 @@
+{
+  "summary": "TWO COLORS",
+  "status": "Preview updated",
+  "controls": {
+    "a": {
+      "value": "#ffdb62",
+      "checked": null,
+      "disabled": false
+    },
+    "b": {
+      "value": "#365183",
+      "checked": null,
+      "disabled": false
+    },
+    "swap": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
