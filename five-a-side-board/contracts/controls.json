@@ -1,0 +1,105 @@
+{
+  "component": "five-a-side-board",
+  "controls": [
+    {
+      "id": "shape",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Field shape",
+      "value": "diamond",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "diamond",
+          "label": "Diamond"
+        },
+        {
+          "value": "box",
+          "label": "Box"
+        }
+      ]
+    },
+    {
+      "id": "position",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Assign selected player to",
+      "value": "0",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "0",
+          "label": "Keeper"
+        },
+        {
+          "value": "1",
+          "label": "Left"
+        },
+        {
+          "value": "2",
+          "label": "Right"
+        },
+        {
+          "value": "3",
+          "label": "Link"
+        },
+        {
+          "value": "4",
+          "label": "Front"
+        }
+      ]
+    },
+    {
+      "id": "assign",
+      "tag": "button",
+      "type": "submit",
+      "label": "Swap position",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "undo",
+      "tag": "button",
+      "type": "submit",
+      "label": "Undo",
+      "value": "",
+      "checked": null,
+      "disabled": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "type": "submit",
+      "label": "Reset",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
