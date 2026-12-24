@@ -1,0 +1,18 @@
+{
+  "slug": "badge-pattern",
+  "title": "Badge Pattern",
+  "category": "Design",
+  "description": "Build an abstract 5×5 pixel stitch badge from two original decorative colors and clear the design.",
+  "package": "@brajesh31-dev/aoashi-badge-pattern",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "badge-pattern.css",
+  "script": "badge-pattern.js",
+  "art": "assets/badge-pattern.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
