@@ -1,0 +1,31 @@
+{
+  "summary": "5/5 UNIQUE · DIAMOND",
+  "status": "",
+  "controls": {
+    "shape": {
+      "value": "diamond",
+      "checked": null,
+      "disabled": false
+    },
+    "position": {
+      "value": "0",
+      "checked": null,
+      "disabled": false
+    },
+    "assign": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "undo": {
+      "value": "",
+      "checked": null,
+      "disabled": true
+    },
+    "reset": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
