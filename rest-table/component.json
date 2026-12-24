@@ -1,0 +1,18 @@
+{
+  "slug": "rest-table",
+  "title": "Rest Table",
+  "category": "Clubhouse",
+  "description": "Arrange sample bottle stations among labeled club tables without duplicate table assignment. Logistics only.",
+  "package": "@brajesh31-dev/aoashi-rest-table",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "rest-table.css",
+  "script": "rest-table.js",
+  "art": "assets/rest-table.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
