@@ -1,0 +1,73 @@
+{
+  "component": "station-schedule",
+  "controls": [
+    {
+      "id": "station",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Station",
+      "value": "Passing cones",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Passing cones",
+          "label": "Passing cones"
+        },
+        {
+          "value": "Board discussion",
+          "label": "Board discussion"
+        },
+        {
+          "value": "Kit pickup",
+          "label": "Kit pickup"
+        }
+      ]
+    },
+    {
+      "id": "slot",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Slot",
+      "value": "09:00",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "09:00",
+          "label": "09:00"
+        },
+        {
+          "value": "09:15",
+          "label": "09:15"
+        },
+        {
+          "value": "09:30",
+          "label": "09:30"
+        }
+      ]
+    },
+    {
+      "id": "assign",
+      "tag": "button",
+      "type": "submit",
+      "label": "Assign station",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
