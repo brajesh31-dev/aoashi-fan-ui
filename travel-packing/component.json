@@ -1,0 +1,18 @@
+{
+  "slug": "travel-packing",
+  "title": "Travel Packing",
+  "category": "Clubhouse",
+  "description": "Track equipment packed for an imaginary team bus journey.",
+  "package": "@brajesh31-dev/aoashi-travel-packing",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "travel-packing.css",
+  "script": "travel-packing.js",
+  "art": "assets/travel-packing.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
