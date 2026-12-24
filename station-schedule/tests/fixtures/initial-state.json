@@ -1,0 +1,21 @@
+{
+  "summary": "0/3 BOOKED",
+  "status": "",
+  "controls": {
+    "station": {
+      "value": "Passing cones",
+      "checked": null,
+      "disabled": false
+    },
+    "slot": {
+      "value": "09:00",
+      "checked": null,
+      "disabled": false
+    },
+    "assign": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
