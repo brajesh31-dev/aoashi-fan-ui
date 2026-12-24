@@ -1,0 +1,16 @@
+{
+  "component": "kit-size-distribution",
+  "title": "Kit Size Distribution",
+  "description": "Increase imaginary large jersey count to six.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#l",
+      "value": "6"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "14 KITS"
+  }
+}
