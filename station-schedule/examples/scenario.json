@@ -1,0 +1,33 @@
+{
+  "component": "station-schedule",
+  "title": "Station Schedule",
+  "description": "Reject duplicate station and then book different Kit pickup in second slot.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#assign"
+    },
+    {
+      "kind": "value",
+      "selector": "#slot",
+      "value": "09:15"
+    },
+    {
+      "kind": "click",
+      "selector": "#assign"
+    },
+    {
+      "kind": "value",
+      "selector": "#station",
+      "value": "Kit pickup"
+    },
+    {
+      "kind": "click",
+      "selector": "#assign"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "2/3 BOOKED"
+  }
+}
