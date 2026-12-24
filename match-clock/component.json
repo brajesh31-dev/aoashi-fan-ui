@@ -1,0 +1,18 @@
+{
+  "slug": "match-clock",
+  "title": "Match Clock",
+  "category": "Matchday",
+  "description": "Run or pause a local elapsed-time clock, add a manual minute and reset.",
+  "package": "@brajesh31-dev/aoashi-match-clock",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "match-clock.css",
+  "script": "match-clock.js",
+  "art": "assets/match-clock.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
