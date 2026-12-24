@@ -1,0 +1,18 @@
+{
+  "slug": "passing-grid",
+  "title": "Passing Grid",
+  "category": "Team",
+  "description": "Draw decorative linked ball routes between selected points on a fictional field diagram, with undo and reset.",
+  "package": "@brajesh31-dev/aoashi-passing-grid",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "passing-grid.css",
+  "script": "passing-grid.js",
+  "art": "assets/passing-grid.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
