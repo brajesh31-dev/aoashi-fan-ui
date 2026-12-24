@@ -1,0 +1,15 @@
+{
+  "component": "match-clock",
+  "title": "Match Clock",
+  "description": "Advance paused demonstration clock by a minute without waiting.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#minute"
+    }
+  ],
+  "expected": {
+    "selector": "#clock",
+    "text": "01:00"
+  }
+}
