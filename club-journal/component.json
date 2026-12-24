@@ -1,0 +1,18 @@
+{
+  "slug": "club-journal",
+  "title": "Club Journal",
+  "category": "Design",
+  "description": "Save dated fictional team journal entries, sort and remove entries, and export an independent JSON archive.",
+  "package": "@brajesh31-dev/aoashi-club-journal",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "club-journal.css",
+  "script": "club-journal.js",
+  "art": "assets/club-journal.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
