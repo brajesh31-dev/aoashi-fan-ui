@@ -1,0 +1,21 @@
+{
+  "summary": "10 KITS",
+  "status": "",
+  "controls": {
+    "s": {
+      "value": "3",
+      "checked": null,
+      "disabled": false
+    },
+    "m": {
+      "value": "5",
+      "checked": null,
+      "disabled": false
+    },
+    "l": {
+      "value": "2",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
