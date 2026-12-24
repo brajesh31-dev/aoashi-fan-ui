@@ -1,0 +1,18 @@
+{
+  "slug": "club-budget",
+  "title": "Club Budget",
+  "category": "Clubhouse",
+  "description": "Allocate fictional tokens to three club categories and flag an over-budget plan. No actual transactions.",
+  "package": "@brajesh31-dev/aoashi-club-budget",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "club-budget.css",
+  "script": "club-budget.js",
+  "art": "assets/club-budget.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
