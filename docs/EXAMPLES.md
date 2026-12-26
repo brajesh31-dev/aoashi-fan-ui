@@ -19,3 +19,8 @@ The gallery browser tests and component interaction suites exercise more states 
 - [Badge Pattern](../badge-pattern/examples/index.html): color first two stitches; assert 2/25 STITCHES.
 
 Fixtures are not recordings or screenshots. The embedding harness uses the actual same-origin document, finds real native controls and dispatches both input and change with modified values. It compares real rendered text. Run a sample from fresh state, then Reload. Browser tests validate additional interaction boundaries, not merely fixture completion. If a component depends on dynamic accessible labels, refresh when a filtered/re-rendered button disappears rather than targeting stale nodes.
+
+
+## Source fixtures are test evidence, not distribution payload
+
+The existing executable scenarios use local source HTML, JSON and artwork via a same-origin iframe. Future JS/CSS-only candidate testing should retain these as separate authorized fixtures and load original installed runtime through verified package URLs, never include examples or HTML in the artifact. Five-a-side Board, Roster Filter and Attendance examples remain source-local. Source fixture behavior cannot establish proposed package availability.
