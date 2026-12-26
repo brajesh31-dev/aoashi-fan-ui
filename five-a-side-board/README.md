@@ -4,7 +4,7 @@ Select illustrated squad members, swap positions on a five-a-side field, change 
 
 Open index.html directly or serve this folder. No runtime dependencies; local only. Original generated fan-inspired illustration; this unofficial project is not endorsed by rights holders. MIT covers original software, not anime IP or third-party artwork. Fictional soccer club only.
 
-Install an existing local archive: `npm install --offline ./brajesh31-dev-aoashi-five-a-side-board-0.1.0.tgz`.
+Install an existing historical illustrated local source archive (not the new code-only payload): `npm install --offline ./brajesh31-dev-aoashi-five-a-side-board-0.1.0.tgz`.
 
 ## Examples, tests and contracts
 
@@ -13,17 +13,17 @@ Install an existing local archive: `npm install --offline ./brajesh31-dev-aoashi
 - [Data contract](docs/data-contract.md) · [troubleshooting](docs/troubleshooting.md)
 - [Behavioral browser test](tests/interaction.cjs) · [contract test](tests/contract.test.cjs)
 
-The intended code-only GitHub Packages installation command, **after publication** and [authentication](https://github.com/brajesh31-dev/aoashi-fan-ui/blob/main/docs/INSTALLATION.md):
+## Separate v0.1.1 distribution boundary
 
-```sh
-npm install @brajesh31-dev/aoashi-five-a-side-board@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-The code-only edition ships neutral decoration instead of anime fan illustrations; source and Pages retain the original fan-inspired art with the existing rights notice.
+The exact source JS contains named franchise character identities and CSS hardcodes fan-inspired portrait artwork. Both the graphical source and model data are preserved, but this component is excluded from the new v0.1.1 original-code-only distribution. Historical v0.1.0 source/registry records are unchanged; the new code-only candidate has independent versioning and reviewed exact contents. No v0.1.1 install command is provided for this held chapter. Historical artifacts, where they exist, are not this new software-only candidate.
 
 ## Component model and actual behavior
 
 Five immutable squad IDs; order is a permutation by position. Selecting a squad member changes selected identity, not the order. Assign swaps selected identity with target position. Shape and accepted swap/reset snapshot order and shape; Undo restores the most recent snapshot and leaves selection unchanged.
+
+### Source-specific boundary and state detail
+
+A card selection does not snapshot the edit; a native shape change snapshots even if the UI is programmatically set to the same shape and a change event is dispatched. Reset snapshots shape/order, but not the currently selected identity, and Undo does not restore selection. The existing old source version remains historical.
 
 ### Worked walkthrough
 
