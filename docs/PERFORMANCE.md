@@ -18,8 +18,13 @@ No benchmark score is claimed. On a local server, inspect devtools network reque
 - Ensure filters do not trigger unintended network calls or external images.
 - Check any new CSS animations with reduced-motion enabled; avoid gratuitous effects.
 
-The 26 source WebP illustrations are intentional project assets, while code-only artifact staging substitutes neutral SVGs. Replacing fan artwork is a distribution boundary, not a reason to optimize by deleting tested assets from the source gallery.
+The 26 source WebP illustrations are intentional project assets. Historical v0.1.0 used neutral SVGs; proposed v0.1.1 excludes artwork and markup. Do not delete baseline gallery assets to satisfy a separate distribution boundary.
 
 ## Maintenance implications
 
 If adding a component, prefer small state models with explicit limits and cheap DOM feedback. Validate edge cases (empty, maximum, invalid, undo) and preserve uniqueness constraints. If a future design genuinely needs hundreds of rows, virtualization or incremental rendering may be justified; benchmark that scenario before introducing dependencies. See [architecture](ARCHITECTURE.md) and [testing](TESTING.md).
+
+
+## Consumer measurement
+
+Measure source and any future authorized candidate separately: the source gallery loads a preview image plus one iframe, while JS/CSS-only installed runtime runs in host markup with separate assets. Compare representative state changes under the same viewport and device before claiming improvements. A missing asset or skipped source-only control is not a performance win.
