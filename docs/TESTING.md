@@ -6,14 +6,13 @@ Use Node 20+ for development. Production demos have no runtime package dependenc
 npm test
 npm run test:security
 npm run test:pack
-npm ci --prefix tools/test-runtime --ignore-scripts
-tools/test-runtime/node_modules/.bin/playwright install --only-shell chromium
-export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
+# Use an already available compatible Playwright/Chromium runtime
+# Set PLAYWRIGHT_MODULE to the installed module path when needed
 npm run test:browser
 npm run test:examples
 ```
 
-The test runner verifies 75 component/viewport combinations plus three gallery/viewport combinations. The independent fixture examples add 75 actual browser cases. Contract tests validate every manifest, package, control ID, fixture and declared output. Archive testing creates a clean temporary npm cache and installs each packed source archive explicitly offline. Security checks cover high-risk new source primitives, public dependency metadata and package staging rules; they are not a full penetration test. Dependency advisory audit requires network access.
+The test runner verifies 75 component/viewport combinations plus three gallery/viewport combinations. The independent fixture examples add 75 actual browser cases. Contract tests validate every manifest, package, control ID, fixture and declared output. Archive testing creates a clean temporary npm cache and installs each packed source archive explicitly offline. Security checks cover high-risk new source primitives, public dependency metadata and package preparation rules; they are not a full penetration test. Dependency advisory audit requires network access.
 
 To test one panel using its real scenario, set `TEST_ONLY=five-a-side-board`. Contract tests can also be run directly with `node --test five-a-side-board/tests/contract.test.cjs`.
 
@@ -27,9 +26,9 @@ If the managed browser installer is unavailable, an already-installed Chromium e
 | Original browser | 25 standalone panels + gallery at three widths | 78 actual interaction/viewport cases |
 | Example browser | independent iframe example for each panel, three widths | 75 verified fixture cases |
 | Source package | each of 25 + umbrella, clean temporary install/cache | 26 explicit offline archive installs |
-| Code-only staging | equivalent package set, neutral SVGs, SHA256/512 | 26 offline installs, approved archive paths |
-| Code-only browser & examples | same staged source and fixture behavior | 153 actual cases |
-| Built Pages examples | explicit 205-file runtime/example artifact | 75 actual cases and 205 exact source bytes |
+| Historical neutral staging | legacy neutral SVG/HTML design | historical v0.1.0 evidence, not candidate |
+| Proposed consumer verification | exact installed JS/CSS and separate authorized fixture markup | pending, 22 candidates plus umbrella |
+| Built Pages examples | explicit 205-file runtime/example artifact | 75 actual cases and baseline 205 exact source files |
 
 These counts describe the implemented suite, not a claim that future runs cannot fail. Source and code-only production runtimes have zero npm dependencies. The browser development runtime is version/integrity locked and audited independently. Advisory audit and managed browser downloads require access to their official services. If an installer fails, record the failure, do not claim managed CI success based only on an already-installed local browser.
 
@@ -45,7 +44,7 @@ The board test checks real swap, portrait offset, shape and Undo. The fixture te
 
 ## Confirm the Pages artifact
 
-The builder creates an explicit 205-file artifact: root gallery runtime, cover and catalog, and eight runtime/example paths per component. The example suite can be pointed at the assembled directory, checking actual path resolution without depending on files omitted from the artifact. After publication, require successful verify/deploy jobs at the exact main commit, then compare live asset bytes. No release or package delivery claim before verification.
+The builder creates an explicit baseline 205-file artifact: root gallery runtime, cover and catalog, and eight runtime/example paths per component. The example suite can be pointed at the assembled directory, checking actual path resolution without depending on files omitted from the artifact. After publication, require successful verify/deploy jobs at the exact main commit, then compare live asset bytes. No release or package delivery claim before verification.
 
 For manual accessibility review see [accessibility](ACCESSIBILITY.md); for issue handling see [triage runbook](TRIAGE_RUNBOOK.md).
 
@@ -59,6 +58,21 @@ A stale selector can fail after Role Tally or Highlight Arrangement regenerates 
 
 ## Package archive evidence
 
-The offline gates use fresh temporary directories, explicit offline configuration, no lifecycle scripts, and validate installed files. Inspect archive names and content rather than relying on working local node_modules. The umbrella must contain the gallery and all component package entry points. Standalone artifacts must include their own sibling CSS/JS, art, metadata, fixture, example and tests. The neutral staged variant must include SVG replacement rather than fan WebPs.
+The offline gates use fresh temporary directories, explicit offline configuration, no lifecycle scripts, and validate installed files. Inspect archive names and content rather than relying on working local node_modules. For legacy full-source packs the umbrella contains the gallery and all component entry points; standalone source archives include artwork, markup and developer fixtures. Historical v0.1.0 neutral archives likewise differ from the proposed v0.1.1 format. The new candidate explicitly excludes HTML, images and examples; confirm installed-original path allowlists rather than applying legacy SVG checks.
 
 Before dispatching any publication, ensure the checked archive is the actual one being published. Compute digest bytes and compare to generated manifests. A version conflict or mismatch is not resolved by overwriting. Read [release](RELEASE.md) for exact preflight and retry boundaries.
+
+
+## Candidate-specific gate (deferred)
+
+The historical v0.1.0 neutral-stage checks cover the old edition, not the proposed v0.1.1 original-code-only archive. Hold Five-a-side Board, Roster Filter and Attendance. When separately authorized, verify 22 audited existing type-only declarations, exactly original JS/CSS and approved docs/licenses/metadata; no HTML, artwork, placeholders or examples. Use separate local source markup/art test fixtures for each eligible installed consumer, check exact response bytes and path provenance, and fail on source-runtime fallback. Do not run staging or registry tests now. Record actual result counts and any unavailable browser evidence separately.
+
+
+## Revised offline verification tooling
+
+The planned code-only builder and verifier are tools/build-aoashi-code-packages.mjs and tools/verify-aoashi-code-packages.mjs. Their CLI takes source and output paths. For reference only, when an exact local preparation run is authorized, the documented invocation is:
+
+    node tools/build-aoashi-code-packages.mjs --source . --output /tmp/aoashi-code-only
+    node tools/verify-aoashi-code-packages.mjs --source . --output /tmp/aoashi-code-only
+
+The offline CI verifies 23 artifacts per scope: GitHub @brajesh31-dev, npm-compatible @brajesh31-dev, and npm-compatible @brajesh31. These are archive validation variants, not registry lookups or submissions. The revised packages workflow performs archive/installed native browser checks; locked test-runtime audit remains separate. The revised manual release workflow is exact-SHA GitHub-only for the 23 candidate previews. The original gallery workflow continues source, browser, examples and SEO evidence; the premium source workflow provides separate source integrity checks. Legacy stage/publisher scripts remain historical; never invoke the publisher for this task. No new registry polling, npm staging or publication is authorized now.
