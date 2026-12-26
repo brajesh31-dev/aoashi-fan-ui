@@ -1,6 +1,6 @@
 # Release process and preservation
 
-The historical v0.1.0 release and 26 public packages exist under the prior neutral-geometry/HTML archive design. Preserve the existing tag, package versions, associated assets and history. Do not relabel historical archives, overwrite a version or infer evidence for a different artifact format. The proposed v0.1.1 original-code-only candidate is distinct and deferred.
+The historical v0.1.0 release and 26 public packages exist under the prior neutral-geometry/HTML archive design. Preserve the existing tag, package versions, associated assets and history. Do not relabel historical archives, overwrite a version or infer evidence for a different artifact format. The separately verified GitHub v0.1.1 original-code preview is distinct; public npm remains deferred.
 
 ## Proposed candidate scope
 
@@ -31,7 +31,7 @@ GitHub's automatic source snapshots may contain existing publicly hosted source 
 
 ## Record and stop conditions
 
-The v0.1.1 version is proposed only. Record exact source change, scope, test results, excluded source-only controls, component count, artifact digest and unresolved checks. A denied or unavailable registry or browser action is not a passing result. Do not reattempt blocked publication, alter protections or work around missing provenance.
+The v0.1.1 GitHub preview versions and named releases are verified. Record exact source change, scope, test results, excluded source-only controls, component count, artifact digest and unresolved checks. A denied or unavailable registry or browser action is not a passing result. Do not reattempt blocked publication, alter protections or work around missing provenance.
 
 Release notes should describe actual behavior, documentation, compatibility and verification only. Security issues require private reproduction and independently verified mitigation. No invented release dates, package commands, accessibility certification, advisory results or uptime guarantees.
 
@@ -45,4 +45,8 @@ The planned code-only builder and verifier are tools/build-aoashi-code-packages.
     node tools/build-aoashi-code-packages.mjs --source . --output /tmp/aoashi-code-only
     node tools/verify-aoashi-code-packages.mjs --source . --output /tmp/aoashi-code-only
 
-The offline CI verifies 23 artifacts per scope: GitHub @brajesh31-dev, npm-compatible @brajesh31-dev, and npm-compatible @brajesh31. These are archive validation variants, not registry lookups or submissions. The revised packages workflow performs archive/installed native browser checks; locked test-runtime audit remains separate. The revised manual release workflow is exact-SHA GitHub-only for the 23 candidate previews. The original gallery workflow continues source, browser, examples and SEO evidence; the premium source workflow provides separate source integrity checks. Legacy stage/publisher scripts remain historical; never invoke the publisher for this task. No new registry polling, npm staging or publication is authorized now.
+The offline CI verifies 23 artifacts per scope: GitHub @brajesh31-dev, npm-compatible @brajesh31-dev, and npm-compatible @brajesh31. These are archive validation variants, not registry lookups or submissions. The revised packages workflow performs archive/installed native browser checks; locked test-runtime audit remains separate. The revised manual release workflow is exact-SHA GitHub-only for the 23 candidate previews. The original gallery workflow continues source, browser, examples and SEO evidence; the premium source workflow provides separate source integrity checks. Legacy stage/publisher scripts remain historical; never invoke the publisher for this task. No public npm polling, staging or submission has occurred.
+
+## Verified v0.1.1 GitHub preview
+
+The [exact distribution inventory](STAGING-INVENTORY.md) records 23 verified new GitHub package versions and named releases (22 controls and umbrella), all 69 release attachment digests and sizes, 69 offline archive installs, 396 installed source/type byte comparisons and 597 installed export resolutions. The historical v0.1.0 release and all 26 public package versions remain unchanged. Five-a-side Board, Roster Filter and Attendance have no v0.1.1 version. All 51 live canonical Pages routes and the robots sitemap were verified. Public npm staging for the 46 ready archives and direct CDN verification remain deferred.
