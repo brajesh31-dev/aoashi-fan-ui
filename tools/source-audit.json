@@ -1,0 +1,1068 @@
+{
+  "schemaVersion": 1,
+  "sourceBaseline": "b620d2b305cac80c81acea4104213fd7fd2610ba",
+  "repo": "brajesh31-dev/aoashi-fan-ui",
+  "version": "0.1.1",
+  "legacyVersion": "0.1.0",
+  "licenseSha256": "7ce57a22275756bc25596f75403be30c661b9f7f1a815282e9621630db2267db",
+  "umbrellaBaseName": "aoashi-fan-ui",
+  "currentControls": 25,
+  "held": [
+    {
+      "slug": "five-a-side-board",
+      "reasons": [
+        "CSS depends on an excluded fan-inspired artwork URL; JavaScript hardcodes franchise character names. Exact source is held, not rewritten."
+      ],
+      "sourceFiles": {
+        "five-a-side-board/five-a-side-board.js": "a0307171f92cff5b8f291efba416ec2364e34ea1ad04ad05e4f2825de6ce7479",
+        "five-a-side-board/five-a-side-board.css": "abe008f97735bd78da9c0b8424a6af7c9bf44c4308accf986aa29e7feb589531",
+        "five-a-side-board/types/component.d.ts": "3321e13ae6976773db2c24467311e55db298c64ac7cb12327924ee82ff2f2605"
+      }
+    },
+    {
+      "slug": "roster-filter",
+      "reasons": [
+        "JavaScript hardcodes franchise character names; exact original source is held."
+      ],
+      "sourceFiles": {
+        "roster-filter/roster-filter.js": "9f51a05985a253348034c5b7a69df73c4c0093047a43670e221b432ec1ffb525",
+        "roster-filter/roster-filter.css": "6c701759bb13baec4b1446a74f13a10ad341dcd02b7b3de977dbf0e9bb7fcc0a",
+        "roster-filter/types/component.d.ts": "e446dc86555c8925165d41ea9b0b878f0e357e81d224b7e6e355331749af9726"
+      }
+    },
+    {
+      "slug": "attendance",
+      "reasons": [
+        "JavaScript hardcodes franchise character names; exact original source is held."
+      ],
+      "sourceFiles": {
+        "attendance/attendance.js": "dca57e06a7ed6dbf907c4265be1f146b53ef73d6675523c00b577140c78457be",
+        "attendance/attendance.css": "6c701759bb13baec4b1446a74f13a10ad341dcd02b7b3de977dbf0e9bb7fcc0a",
+        "attendance/types/component.d.ts": "f45bbbd67c22be60dc35a46e639e55208defb2335041076519b186322f4b9905"
+      }
+    }
+  ],
+  "eligible": [
+    {
+      "slug": "role-tally",
+      "baseName": "aoashi-role-tally",
+      "description": "Allocate fictional squad role slots with a fixed five-player limit and live counts.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "roles",
+          "element": "div"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "role-tally/role-tally.js": "eb475a3afac48e4a22e7f8dbd019d8ff4f74a5b58f422334ea266e161c5cdd48",
+        "role-tally/role-tally.css": "12700fc4acc3f9d094d619cd923e610d7610d8e5cee023ef0bf46a3bb6b59af1",
+        "role-tally/types/component.d.ts": "9c66d21f6fd9860d15ac918a604d7d1dd9bfe8ee9f90f2250927d986919aa2ce"
+      }
+    },
+    {
+      "slug": "substitution-queue",
+      "baseName": "aoashi-substitution-queue",
+      "description": "Queue fictional substitutions by player, prioritize a queued name, and complete the first entry.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "queue",
+          "element": "div"
+        },
+        {
+          "id": "reserve",
+          "element": "select",
+          "options": [
+            {
+              "value": "Reserve A",
+              "selected": false
+            },
+            {
+              "value": "Reserve B",
+              "selected": false
+            },
+            {
+              "value": "Reserve C",
+              "selected": false
+            }
+          ],
+          "note": "neutral example roster values; the original script reads the consumer-provided select value and does not hardcode names"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "complete",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "substitution-queue/substitution-queue.js": "51aacf6f119962091a3dbf6ca93ba7f7a65581900ec9581bd67865c814d64e7b",
+        "substitution-queue/substitution-queue.css": "6c701759bb13baec4b1446a74f13a10ad341dcd02b7b3de977dbf0e9bb7fcc0a",
+        "substitution-queue/types/component.d.ts": "96a7ab9ccf91859dccd31e90dda67b5e7455a2586779d95036b8f9d85fbfcf5c"
+      }
+    },
+    {
+      "slug": "station-schedule",
+      "baseName": "aoashi-station-schedule",
+      "description": "Schedule imaginary club stations into separate slots; prevent duplicate assignments.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "slots",
+          "element": "div"
+        },
+        {
+          "id": "station",
+          "element": "select",
+          "options": [
+            {
+              "value": "Passing cones",
+              "selected": false
+            },
+            {
+              "value": "Board discussion",
+              "selected": false
+            },
+            {
+              "value": "Kit pickup",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "slot",
+          "element": "select",
+          "options": [
+            {
+              "value": "09:00",
+              "selected": false
+            },
+            {
+              "value": "09:15",
+              "selected": false
+            },
+            {
+              "value": "09:30",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "assign",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "station-schedule/station-schedule.js": "60b7eeb25e24fdf5b1c62a048e495c156ca9afb7ea748bb36a76718475005111",
+        "station-schedule/station-schedule.css": "f69c64deb931e2316f161328fe4272476dc8ac5f27d851213b403cd5aa7e581c",
+        "station-schedule/types/component.d.ts": "bdfcc2c85de1691632600b86b2cdb44056f3d06c63f2a7191a15aa1729734159"
+      }
+    },
+    {
+      "slug": "passing-grid",
+      "baseName": "aoashi-passing-grid",
+      "description": "Draw decorative linked ball routes between selected points on a fictional field diagram, with undo and reset.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "pitch",
+          "element": "svg",
+          "viewbox": "0 0 300 180",
+          "aria-label": "Pass diagram"
+        },
+        {
+          "id": "nodes",
+          "element": "div"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "passing-grid/passing-grid.js": "8773d919ed91f981289ab59638a60498e7983d708e01f1628d4e14227d645ffb",
+        "passing-grid/passing-grid.css": "98c4833c4b1060cec16e7d0d80aad4093b0a6f7a41f1c727ea964d4a880547b7",
+        "passing-grid/types/component.d.ts": "858ce1e481cad5db419e3d107dc4446476eb4b34d84ca2dd5f7b2b158e306491"
+      }
+    },
+    {
+      "slug": "bib-colors",
+      "baseName": "aoashi-bib-colors",
+      "description": "Customize two contrasting fictional team bibs and detect matching colors.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "bibs",
+          "element": "div"
+        },
+        {
+          "id": "home",
+          "element": "div"
+        },
+        {
+          "id": "away",
+          "element": "div"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "color",
+          "value": "#ffdb62"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "color",
+          "value": "#365183"
+        },
+        {
+          "id": "swap",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "bib-colors/bib-colors.js": "3dfec14ce2a53bd3c9a87e73a39f5b677cc214f86267fd3fa030bbbf8ee526b9",
+        "bib-colors/bib-colors.css": "118914c4d18e99b15de696cd713b157c2c8820e1d3d2b81215ad429a131dfe23",
+        "bib-colors/types/component.d.ts": "ddbebe520ad9d714b746946b64654f44d0133a70057bee2fa8f85c2552690ae6"
+      }
+    },
+    {
+      "slug": "scoreboard",
+      "baseName": "aoashi-scoreboard",
+      "description": "Manage fictional home and away goals, undo a scoring entry and reset the board.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "score",
+          "element": "div"
+        },
+        {
+          "id": "history",
+          "element": "div"
+        },
+        {
+          "id": "home",
+          "element": "button"
+        },
+        {
+          "id": "away",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "scoreboard/scoreboard.js": "7f8aa8e2a7685683bd54942d6d9f2d3a66fd743fc306180f51b0748a33e7ee15",
+        "scoreboard/scoreboard.css": "7a19a5b22245a953f65889338ca7b9898343cc8cd90c4dec56f0339475412c05",
+        "scoreboard/types/component.d.ts": "b7e4ac0e7754ce0e4f0f6d0e0f96a380bad0b805e1f35af6ce457dd702463a95"
+      }
+    },
+    {
+      "slug": "match-clock",
+      "baseName": "aoashi-match-clock",
+      "description": "Run or pause a local elapsed-time clock, add a manual minute and reset.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "clock",
+          "element": "div"
+        },
+        {
+          "id": "start",
+          "element": "button"
+        },
+        {
+          "id": "pause",
+          "element": "button"
+        },
+        {
+          "id": "minute",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "match-clock/match-clock.js": "3a12b1fa1d29d9470ccf3761f855b19bcb3a1e839578f2c7cacca399dc829c5b",
+        "match-clock/match-clock.css": "2b777d7ddeb89f09a8f7997e4d32b0f42dbbbe4c9eb8e4f43049477ec8cae783",
+        "match-clock/types/component.d.ts": "4d6b80bd473c1916b1ee4b17fdd6ad065faa77e3a6b90bca6b178c4fc932f302"
+      }
+    },
+    {
+      "slug": "fixture-calendar",
+      "baseName": "aoashi-fixture-calendar",
+      "description": "Add a sample fixture with a date and opponent, keep the schedule chronologically sorted, and reject duplicates.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "fixtures",
+          "element": "div"
+        },
+        {
+          "id": "date",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-24"
+        },
+        {
+          "id": "opponent",
+          "element": "input",
+          "value": "North Club",
+          "maxlength": "30"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "fixture-calendar/fixture-calendar.js": "fa70da0f3bf151b329820bc0ec963d3433fc65916d25d9e2d6c745efb66dfce8",
+        "fixture-calendar/fixture-calendar.css": "f69c64deb931e2316f161328fe4272476dc8ac5f27d851213b403cd5aa7e581c",
+        "fixture-calendar/types/component.d.ts": "cd4843baec5ca82fcfc7a9c760306009faaa4cd92abc94777e24635322fa27b5"
+      }
+    },
+    {
+      "slug": "league-table",
+      "baseName": "aoashi-league-table",
+      "description": "Sort an imaginary league by points, goals, alphabetical order or goal difference.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "table",
+          "element": "table"
+        },
+        {
+          "id": "sort",
+          "element": "select",
+          "options": [
+            {
+              "value": "pts",
+              "selected": false
+            },
+            {
+              "value": "gf",
+              "selected": false
+            },
+            {
+              "value": "gd",
+              "selected": false
+            },
+            {
+              "value": "name",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "league-table/league-table.js": "a2676f7afb99f0e437c698a681e3d0466b91105fe8345a6364b19489088da806",
+        "league-table/league-table.css": "241306554d073b26df30e41d0cf4319ab934be63bdd1f241224d1d041ae79d4f",
+        "league-table/types/component.d.ts": "177e73cc3f297ec7779f5090ab25c26e9707e621a741cd1826efbb664dc731b3"
+      }
+    },
+    {
+      "slug": "points-calculator",
+      "baseName": "aoashi-points-calculator",
+      "description": "Calculate league points using sample wins, draws and losses with whole-number validation.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "points",
+          "element": "div"
+        },
+        {
+          "id": "played",
+          "element": "div"
+        },
+        {
+          "id": "wins",
+          "element": "input",
+          "type": "number",
+          "value": "3",
+          "min": "0",
+          "max": "90"
+        },
+        {
+          "id": "draws",
+          "element": "input",
+          "type": "number",
+          "value": "2",
+          "min": "0",
+          "max": "90"
+        },
+        {
+          "id": "losses",
+          "element": "input",
+          "type": "number",
+          "value": "1",
+          "min": "0",
+          "max": "90"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "points-calculator/points-calculator.js": "c293e37a785b458889f43177af951592c674f173adda0980df636c258aec9bd2",
+        "points-calculator/points-calculator.css": "6c701759bb13baec4b1446a74f13a10ad341dcd02b7b3de977dbf0e9bb7fcc0a",
+        "points-calculator/types/component.d.ts": "fd97fdfd47125475301c926ae9eed81bb354482561b317f0a4293e59e22e5401"
+      }
+    },
+    {
+      "slug": "match-notes",
+      "baseName": "aoashi-match-notes",
+      "description": "Edit fictional match observations in three categories and download a complete local note card.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "note",
+          "element": "div"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Friendly match",
+          "maxlength": "45"
+        },
+        {
+          "id": "high",
+          "element": "textarea",
+          "maxlength": "200",
+          "initialText": "Teamwork"
+        },
+        {
+          "id": "next",
+          "element": "textarea",
+          "maxlength": "200",
+          "initialText": "Communication"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "match-notes/match-notes.js": "40d1e1cfe80fba314b699100d1d9bd6a43b21f5dfc6a027727de4703697cb614",
+        "match-notes/match-notes.css": "12700fc4acc3f9d094d619cd923e610d7610d8e5cee023ef0bf46a3bb6b59af1",
+        "match-notes/types/component.d.ts": "e681f896233ea2f05a07b36bfc7e7a26929f3c244ea5a3527ca9365ee182dc82"
+      }
+    },
+    {
+      "slug": "equipment-inventory",
+      "baseName": "aoashi-equipment-inventory",
+      "description": "Track fictional available and reserved equipment, with stock limits.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "stock",
+          "element": "div"
+        },
+        {
+          "id": "item",
+          "element": "select",
+          "options": [
+            {
+              "value": "Ball",
+              "selected": false
+            },
+            {
+              "value": "Cone",
+              "selected": false
+            },
+            {
+              "value": "Bib",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "issue",
+          "element": "button"
+        },
+        {
+          "id": "return",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "equipment-inventory/equipment-inventory.js": "23028a9d589af752c26445681086a797f4b8972f1122da6b35111a966637039b",
+        "equipment-inventory/equipment-inventory.css": "f69c64deb931e2316f161328fe4272476dc8ac5f27d851213b403cd5aa7e581c",
+        "equipment-inventory/types/component.d.ts": "f5793d9829b5de2312d4c3bc9da467cc417eacb2f1d649e7d9b4dced4271b7ad"
+      }
+    },
+    {
+      "slug": "rest-table",
+      "baseName": "aoashi-rest-table",
+      "description": "Arrange sample bottle stations among labeled club tables without duplicate table assignment. Logistics only.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tables",
+          "element": "div"
+        },
+        {
+          "id": "table",
+          "element": "select",
+          "options": [
+            {
+              "value": "Gate",
+              "selected": false
+            },
+            {
+              "value": "Bench",
+              "selected": false
+            },
+            {
+              "value": "Clubhouse",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "number",
+          "value": "4",
+          "min": "0",
+          "max": "30"
+        },
+        {
+          "id": "place",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "rest-table/rest-table.js": "105edf65f0530d8deb4c5fd221d81a70ea50aa1bf9eeb41a2703b52cfb77a2df",
+        "rest-table/rest-table.css": "f69c64deb931e2316f161328fe4272476dc8ac5f27d851213b403cd5aa7e581c",
+        "rest-table/types/component.d.ts": "8d77e4b7114d42f9349903e8b1f6c1005d3376f20c6e17e6d99ad32b3be078fd"
+      }
+    },
+    {
+      "slug": "kit-size-distribution",
+      "baseName": "aoashi-kit-size-distribution",
+      "description": "Adjust counts for imaginary jersey sizes and visualize proportional bars.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "sizes",
+          "element": "div"
+        },
+        {
+          "id": "s",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "0",
+          "max": "20"
+        },
+        {
+          "id": "m",
+          "element": "input",
+          "type": "range",
+          "value": "5",
+          "min": "0",
+          "max": "20"
+        },
+        {
+          "id": "l",
+          "element": "input",
+          "type": "range",
+          "value": "2",
+          "min": "0",
+          "max": "20"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "kit-size-distribution/kit-size-distribution.js": "797aec4b6fb066c9146516d94eb300ffd51cc1aac0974da88225b3f2602679a0",
+        "kit-size-distribution/kit-size-distribution.css": "6c701759bb13baec4b1446a74f13a10ad341dcd02b7b3de977dbf0e9bb7fcc0a",
+        "kit-size-distribution/types/component.d.ts": "b9c005fd4708e74879bf945429cc636e2725df61d49cfc18b78a06d033d6b7b6"
+      }
+    },
+    {
+      "slug": "travel-packing",
+      "baseName": "aoashi-travel-packing",
+      "description": "Track equipment packed for an imaginary team bus journey.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "meter",
+          "element": "progress",
+          "max": "5"
+        },
+        {
+          "id": "list",
+          "element": "div"
+        },
+        {
+          "id": "all",
+          "element": "button"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "travel-packing/travel-packing.js": "9fd01df17d48eb93eeb356e54154fdeca6f3a8aff54d24945468d1511fbc8386",
+        "travel-packing/travel-packing.css": "12700fc4acc3f9d094d619cd923e610d7610d8e5cee023ef0bf46a3bb6b59af1",
+        "travel-packing/types/component.d.ts": "862f5b3a0eddf29996761fd243939bf5eb69c9798c57756f8355a0062fcac545"
+      }
+    },
+    {
+      "slug": "club-budget",
+      "baseName": "aoashi-club-budget",
+      "description": "Allocate fictional tokens to three club categories and flag an over-budget plan. No actual transactions.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "balance",
+          "element": "div"
+        },
+        {
+          "id": "allocation",
+          "element": "div"
+        },
+        {
+          "id": "budget",
+          "element": "input",
+          "type": "number",
+          "value": "100",
+          "min": "0",
+          "max": "500"
+        },
+        {
+          "id": "gear",
+          "element": "input",
+          "type": "number",
+          "value": "25",
+          "min": "0",
+          "max": "500"
+        },
+        {
+          "id": "travel",
+          "element": "input",
+          "type": "number",
+          "value": "30",
+          "min": "0",
+          "max": "500"
+        },
+        {
+          "id": "print",
+          "element": "input",
+          "type": "number",
+          "value": "15",
+          "min": "0",
+          "max": "500"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "club-budget/club-budget.js": "f1deb5da523b0c5edc5d29065bcfdf5b3957823a5fb783c0a6ae0b86cc33946b",
+        "club-budget/club-budget.css": "6c701759bb13baec4b1446a74f13a10ad341dcd02b7b3de977dbf0e9bb7fcc0a",
+        "club-budget/types/component.d.ts": "58f968da708a310f1ba75c60c6e2656b47b34ea0b86de580b84921fdf9a0c009"
+      }
+    },
+    {
+      "slug": "team-poster",
+      "baseName": "aoashi-team-poster",
+      "description": "Compose a fictional sporting poster with live title, date, contrast and layout choices.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "poster",
+          "element": "div"
+        },
+        {
+          "id": "title-out",
+          "element": "h3"
+        },
+        {
+          "id": "date-out",
+          "element": "p"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Match Day",
+          "maxlength": "35"
+        },
+        {
+          "id": "date",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-24"
+        },
+        {
+          "id": "style",
+          "element": "select",
+          "options": [
+            {
+              "value": "Classic",
+              "selected": false
+            },
+            {
+              "value": "Night",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "team-poster/team-poster.js": "548534527b55911bc549fafa6cee8e5f35d1f4f3c159e8adcac6227afe7cd141",
+        "team-poster/team-poster.css": "4b19c75d2d83add314d8ea0d3b24ff2a8c4333b7829ac3ccf0eb975d1981d106",
+        "team-poster/types/component.d.ts": "2bf17b10d6d3666702c872e844ffbab40996105787e41ca801ed6863819a8612"
+      }
+    },
+    {
+      "slug": "field-stripes",
+      "baseName": "aoashi-field-stripes",
+      "description": "Generate a decorative field-stripe preview using stripe count and direction.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "field",
+          "element": "svg",
+          "viewbox": "0 0 300 180",
+          "aria-label": "Decorative field"
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "range",
+          "value": "6",
+          "min": "2",
+          "max": "12"
+        },
+        {
+          "id": "dir",
+          "element": "select",
+          "options": [
+            {
+              "value": "h",
+              "selected": false
+            },
+            {
+              "value": "v",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "field-stripes/field-stripes.js": "9634888010392cdf30681e5196c5d967e81bc1be4bc6ea2d8664dfa312fe1fa6",
+        "field-stripes/field-stripes.css": "f69c64deb931e2316f161328fe4272476dc8ac5f27d851213b403cd5aa7e581c",
+        "field-stripes/types/component.d.ts": "7d6d7a572bd28abb4b65e39eb3ec638b7c0fc0504294c33f92414e1e25b5c80d"
+      }
+    },
+    {
+      "slug": "badge-pattern",
+      "baseName": "aoashi-badge-pattern",
+      "description": "Build an abstract 5×5 pixel stitch badge from two original decorative colors and clear the design.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "badge",
+          "element": "div"
+        },
+        {
+          "id": "thread",
+          "element": "select",
+          "options": [
+            {
+              "value": "1",
+              "selected": false
+            },
+            {
+              "value": "2",
+              "selected": false
+            },
+            {
+              "value": "0",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "badge-pattern/badge-pattern.js": "5b165cbdb4f24fbc66883d997e84abe98da114c616737e4559f2f31c396044a3",
+        "badge-pattern/badge-pattern.css": "837ccb16693efca38244a47f59e54bd3bdbec015d0b3c8b3c0d77fd4ad730c0c",
+        "badge-pattern/types/component.d.ts": "b1f11bcb8bc48b76cfbdf15ccf7678c78c191154cbc2f88b26ca6358ceac3cda"
+      }
+    },
+    {
+      "slug": "highlight-arrangement",
+      "baseName": "aoashi-highlight-arrangement",
+      "description": "Arrange fictional match-event cards in reading order, move cards up or down and undo changes.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "highlights",
+          "element": "div"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "highlight-arrangement/highlight-arrangement.js": "f0e24a0ae3d50c26c6935155a4cfaec0894c8e723d095553256896f8661c6b43",
+        "highlight-arrangement/highlight-arrangement.css": "12700fc4acc3f9d094d619cd923e610d7610d8e5cee023ef0bf46a3bb6b59af1",
+        "highlight-arrangement/types/component.d.ts": "28b114ff06ff0a9152c5d9aa39d2e7bff2f6f930368fd9bcfdcaa073576222ba"
+      }
+    },
+    {
+      "slug": "soccer-memory",
+      "baseName": "aoashi-soccer-memory",
+      "description": "Match four paired soccer symbols in a keyboard-friendly card game, counting attempts and preserving matches.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "cards",
+          "element": "div"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "soccer-memory/soccer-memory.js": "861becd85888ecdf7690fccd211a40423c59dff1ec7c7d1e4a8ce9be15bcae4a",
+        "soccer-memory/soccer-memory.css": "68632a1de72885a4effdec0a9df9fcf95f0dc5552a1f5419dd8705c5c763c45f",
+        "soccer-memory/types/component.d.ts": "c4a1642c39a402cb3a886f4fcf7ba99253fb57a52aaf9d9bb4fb3097d683f465"
+      }
+    },
+    {
+      "slug": "club-journal",
+      "baseName": "aoashi-club-journal",
+      "description": "Save dated fictional team journal entries, sort and remove entries, and export an independent JSON archive.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "entries",
+          "element": "div"
+        },
+        {
+          "id": "date",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-24"
+        },
+        {
+          "id": "note",
+          "element": "textarea",
+          "maxlength": "200",
+          "initialText": "Team spirit"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "club-journal/club-journal.js": "ac9b58767cbad32dbf912eebd1318e523e821dd444cce9c51dc61064cb0ffef2",
+        "club-journal/club-journal.css": "f69c64deb931e2316f161328fe4272476dc8ac5f27d851213b403cd5aa7e581c",
+        "club-journal/types/component.d.ts": "846708d565165308d5600e91790eb5512b01d61c425a644c2690f8a5d1dd001f"
+      }
+    }
+  ],
+  "documentationDefaultPolicy": "Host DOM contracts document native elements, IDs, option domains and neutral example values. Substitution Queue sample choices are neutral placeholders; original JS/CSS and type-only declarations remain exact. No HTML, artwork or fan names are distributed."
+}
