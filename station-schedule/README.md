@@ -15,9 +15,9 @@ Install an existing historical illustrated local source archive (not the new cod
 
 ## Separate v0.1.1 distribution boundary
 
-Historical v0.1.0 source/registry records are unchanged; the new code-only candidate has independent versioning and reviewed exact contents. The planned v0.1.1 payload is exact eligible original JS and CSS, vetted type-only DOM declarations and necessary package metadata and software license/notices. It contains no HTML, source illustrations, neutral artwork, named example fixtures or unrelated assets. Types are structural declarations, not runtime exports; use the published package’s documented `./types` subpath (umbrella by slug) after verifying artifact contents. The consumer supplies compatible authorized DOM markup; do not assume standalone HTML or an importable class. The source and Pages keep their existing illustrations.
+Historical v0.1.0 source/registry records are unchanged; the verified code-only preview has independent versioning and reviewed exact contents. The verified v0.1.1 payload is exact eligible original JS and CSS, vetted type-only DOM declarations and necessary package metadata and software license/notices. It contains no HTML, source illustrations, neutral artwork, named example fixtures or unrelated assets. Types are structural declarations, not runtime exports; use the published package’s documented `./types` subpath (umbrella by slug) after verifying artifact contents. The consumer supplies compatible authorized DOM markup; do not assume standalone HTML or an importable class. The source and Pages keep their existing illustrations.
 
-After the eligible v0.1.1 GitHub Packages artifact is actually published and its visibility/authentication verified, the conditional command is:
+The exact v0.1.1 GitHub Packages version has been verified as public; use the normal GitHub Packages authentication and this explicit version:
 
 ```sh
 npm install @brajesh31-dev/aoashi-station-schedule@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
@@ -44,3 +44,5 @@ The standalone page retains state only in the current document. The independentl
 Native selects, named Remove by slot and conflict status; summary counts booked times. This is not a synced calendar.
 
 No export, reminder, or physical training plan. See [data contract](docs/data-contract.md) for logical state and [integration](docs/integration.md) to embed. Always re-run the real browser scenario after modifying source markup, selectors, default options or styling.
+
+The public GitHub Packages version for this chapter is verified as `@brajesh31-dev/aoashi-station-schedule@0.1.1`. See the [verified release inventory](../docs/STAGING-INVENTORY.md). Public npm staging is deferred.
