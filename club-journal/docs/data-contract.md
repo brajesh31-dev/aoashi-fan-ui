@@ -19,6 +19,10 @@ Initial summary: **0 ENTRIES**. The source uses ephemeral local page state. Do n
 
 The executable example expects `#summary` to become `1 ENTRIES`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
 
+## Source-specific integration caveats
+
+Saving clears only note, not date. Duplicate dates retain their separate notes and stable chronological ordering. Removing is by current rendered array index; there is no undo. Invalid save sets Add date and note; later valid save does not explicitly clear that message, so use actual #entries/#summary as state. Download contains all current stored date/note objects in sorted order, excluding unsaved draft. Do not use real team data or private notes.
+
 ## State transitions and invariants
 
 Array of date/note objects; Add requires nonempty date and trimmed note, clears note after success, sorts ascending date. Removal by rendered index. Export enabled for nonempty list.
