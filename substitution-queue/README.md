@@ -4,7 +4,7 @@ Queue fictional substitutions by player, prioritize a queued name, and complete 
 
 Open index.html directly or serve this folder. No runtime dependencies; local only. Original generated fan-inspired illustration; this unofficial project is not endorsed by rights holders. MIT covers original software, not anime IP or third-party artwork. Fictional soccer club only.
 
-Install an existing local archive: `npm install --offline ./brajesh31-dev-aoashi-substitution-queue-0.1.0.tgz`.
+Install an existing historical illustrated local source archive (not the new code-only payload): `npm install --offline ./brajesh31-dev-aoashi-substitution-queue-0.1.0.tgz`.
 
 ## Examples, tests and contracts
 
@@ -13,17 +13,25 @@ Install an existing local archive: `npm install --offline ./brajesh31-dev-aoashi
 - [Data contract](docs/data-contract.md) · [troubleshooting](docs/troubleshooting.md)
 - [Behavioral browser test](tests/interaction.cjs) · [contract test](tests/contract.test.cjs)
 
-The intended code-only GitHub Packages installation command, **after publication** and [authentication](https://github.com/brajesh31-dev/aoashi-fan-ui/blob/main/docs/INSTALLATION.md):
+## Separate v0.1.1 distribution boundary
+
+Historical v0.1.0 source/registry records are unchanged; the new code-only candidate has independent versioning and reviewed exact contents. The planned v0.1.1 payload is exact eligible original JS and CSS, vetted type-only DOM declarations and necessary package metadata and software license/notices. It contains no HTML, source illustrations, neutral artwork, named example fixtures or unrelated assets. Types are structural declarations, not runtime exports; use the published package’s documented `./types` subpath (umbrella by slug) after verifying artifact contents. The consumer supplies compatible authorized DOM markup; do not assume standalone HTML or an importable class. The source and Pages keep their existing illustrations.
+
+After the eligible v0.1.1 GitHub Packages artifact is actually published and its visibility/authentication verified, the conditional command is:
 
 ```sh
-npm install @brajesh31-dev/aoashi-substitution-queue@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/aoashi-substitution-queue@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The code-only edition ships neutral decoration instead of anime fan illustrations; source and Pages retain the original fan-inspired art with the existing rights notice.
+Public npm preparation is a separate artifact/evidence step; it is not a submission to npmjs.org. Verify actual registry availability and exact artifact integrity; no current publication is asserted.
 
 ## Component model and actual behavior
 
 Array of unique reserve names in insertion order. Add rejects an already queued name. Move up swaps adjacent entries, first cannot move. Complete shifts front and reports name.
+
+### Source-specific boundary and state detail
+
+The JS itself reads arbitrary reserve values from supplied native select; the illustrated source HTML and its fixtures include named fictional character choices. A separate code-only consumer must supply original, authorized neutral options. The exact JS/CSS does not hardcode those names. A duplicate error status may remain visible after later successful operations; inspect current number/order of rows as model evidence.
 
 ### Worked walkthrough
 
