@@ -12,6 +12,6 @@ See [architecture](docs/ARCHITECTURE.md), [testing](docs/TESTING.md) and [releas
 
 ## Candidate scope and review boundaries
 
-The 25-control illustrated source remains intact. Preserve historical v0.1.0 release and public package versions. The proposed original JS/CSS-only v0.1.1 candidate excludes Board, Roster Filter and Attendance due to named content/art coupling; 22 eligible runtime candidates and umbrella need exact original-code allowlists and installed browser evidence. No HTML/art/examples in candidate. Do not use historical neutral stage scripts as v0.1.1 evidence or run registry operations during deferred work.
+The 25-control illustrated source remains intact. Preserve historical v0.1.0 release and public package versions. The verified original-code v0.1.1 preview excludes Board, Roster Filter and Attendance due to named content/art coupling; 22 eligible runtime candidates and umbrella need exact original-code allowlists and installed browser evidence. No HTML/art/examples in candidate. Do not use historical neutral stage scripts as v0.1.1 evidence or run registry operations during deferred work.
 
 Focus on real source behavior: native input validation, bounded states, keyboard and visible feedback, local output and exact test fixtures. For example, a queue duplicate rejection differs from a negative fictional budget, and a disabled reserved seat is not network failure. Correct the actual behavior rather than weakening the expected test value.
