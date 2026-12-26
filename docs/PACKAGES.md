@@ -6,14 +6,14 @@ The existing source gallery has 25 controls and 26 WebP illustrations. Its basel
 |---|---|---|
 | Illustrated source | Existing source and Pages | 25 component HTML/CSS/JS documents, fan-inspired WebP, examples and developer files. Original-code MIT does not cover fan art. |
 | Historical v0.1.0 | Existing release and 26 confirmed public package names | Historical neutral geometric placeholders, HTML and associated software archive design. Preserve without change. |
-| Proposed v0.1.1 | Deferred, not staged or published | 22 candidate original JS/CSS runtimes, exact source-derived type-only declarations, original-code docs/licenses and packaging metadata; no HTML, art, SVG placeholders or examples. |
+| v0.1.1 | Verified public GitHub preview; public npm deferred | 22 eligible original JS/CSS runtimes, exact source-derived type-only declarations, original-code docs/licenses and packaging metadata; no HTML, art, SVG placeholders or examples. |
 | Source-only holds | Five-a-side Board, Roster Filter, Attendance | Board has named identities and an artwork-backed CSS atlas; Filter and Attendance contain named character records. Keep them in source only. |
 
-The 22 eligible technical candidates plus one umbrella (23 candidate artifacts) need exact path and provenance validation. This does not reduce the 25-control source gallery. The umbrella may not contain held runtime or source art. Do not substitute neutral decoration to work around a hold; a rights-safe redesign would require separate review and testing.
+The 22 audited eligible runtimes plus one umbrella (23 verified packages) passed exact path and installed provenance validation. This does not reduce the 25-control source gallery. The umbrella may not contain held runtime or source art. Do not substitute neutral decoration to work around a hold; a rights-safe redesign would require separate review and testing.
 
 ## Source archives versus a proposed code-only artifact
 
-Baseline source manifests are private. The legacy offline source verification creates 26 temporary full-source packs, including artwork and developer files. The old stage script used neutral artwork and HTML for its historical release. Neither proves the proposed v0.1.1 artifact is ready.
+Baseline source manifests are private. The legacy offline source verification creates 26 temporary full-source packs, including artwork and developer files. The old stage script used neutral artwork and HTML for its historical release. Neither proves the v0.1.1 artifact is ready; the separate new workflow supplies verified evidence.
 
 The candidate allowlist includes only reviewed original JS/CSS, 22 audited existing type-only component declarations, valid original-code documentation and license, and necessary packaging metadata. Remove HTML, examples, gallery code, WebP, source artwork and replacement SVG. Source markup and artwork may be separate authorized browser test fixtures, never archive payload.
 
@@ -33,4 +33,8 @@ The planned code-only builder and verifier are tools/build-aoashi-code-packages.
     node tools/build-aoashi-code-packages.mjs --source . --output /tmp/aoashi-code-only
     node tools/verify-aoashi-code-packages.mjs --source . --output /tmp/aoashi-code-only
 
-The offline CI verifies 23 artifacts per scope: GitHub @brajesh31-dev, npm-compatible @brajesh31-dev, and npm-compatible @brajesh31. These are archive validation variants, not registry lookups or submissions. The revised packages workflow performs archive/installed native browser checks; locked test-runtime audit remains separate. The revised manual release workflow is exact-SHA GitHub-only for the 23 candidate previews. The original gallery workflow continues source, browser, examples and SEO evidence; the premium source workflow provides separate source integrity checks. Legacy stage/publisher scripts remain historical; never invoke the publisher for this task. No new registry polling, npm staging or publication is authorized now.
+The offline CI verifies 23 artifacts per scope: GitHub @brajesh31-dev, npm-compatible @brajesh31-dev, and npm-compatible @brajesh31. These are archive validation variants, not registry lookups or submissions. The revised packages workflow performs archive/installed native browser checks; locked test-runtime audit remains separate. The revised manual release workflow is exact-SHA GitHub-only for the 23 verified previews. The original gallery workflow continues source, browser, examples and SEO evidence; the premium source workflow provides separate source integrity checks. Legacy stage/publisher scripts remain historical; never invoke the publisher for this task. No public npm polling, staging or publication has occurred.
+
+## Verified v0.1.1 GitHub preview
+
+The [exact distribution inventory](STAGING-INVENTORY.md) records 23 verified new GitHub package versions and named releases (22 controls and umbrella), all 69 release attachment digests and sizes, 69 offline archive installs, 396 installed source/type byte comparisons and 597 installed export resolutions. The historical v0.1.0 release and all 26 public package versions remain unchanged. Five-a-side Board, Roster Filter and Attendance have no v0.1.1 version. All 51 live canonical Pages routes and the robots sitemap were verified. Public npm staging for the 46 ready archives and direct CDN verification remain deferred.
