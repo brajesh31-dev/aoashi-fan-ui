@@ -31,4 +31,4 @@ See [SECURITY](../SECURITY.md), [CONTRIBUTING](../CONTRIBUTING.md), [testing](TE
 
 ## Distribution-specific triage
 
-When an issue concerns release assets, identify which edition it refers to before changing code: historical neutral HTML/art v0.1.0, illustrated source, or proposed v0.1.1 original code-only. Do not apply the old stage tooling to the new candidate. Three source-only held controls remain visible in source. Ask for exact source revision and sanitized archive path/content evidence; no package polling or registry login for the deferred candidate.
+When an issue concerns release assets, identify which edition it refers to before changing code: historical neutral HTML/art v0.1.0, illustrated source, or verified v0.1.1 original code-only. Do not apply the old stage tooling to the new candidate. Three source-only held controls remain visible in source. Ask for exact source revision and sanitized archive path/content evidence; no package polling or registry login for deferred public npm staging.
