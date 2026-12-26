@@ -15,3 +15,9 @@ Describe the affected component or workflow, exact revision, browser/version, im
 The site consists of static HTML, CSS and browser JavaScript with no production npm dependencies. Tests install a pinned development browser runtime. Local UI samples are not intended for confidential records. Features that intentionally create local downloads are not uploads. Do not run untrusted modifications or use the test runner to browse arbitrary external pages.
 
 Security checks are a layer of defense, not an assurance of absence of vulnerabilities. See [threat model](docs/THREAT_MODEL.md) and [dependency maintenance](docs/DEPENDENCIES.md).
+
+## Artifact integrity and scope
+
+Historical v0.1.0 public package versions and release must remain unchanged. Proposed v0.1.1 holds Five-a-side Board (named identities and CSS art atlas), Roster Filter and Attendance (named records), excludes all markup/art/examples, and uses exact audited original JS/CSS, type-only declarations and code-focused metadata/docs. The candidate remains deferred; no registry login, package polling or publication. Review allowlists and installed byte provenance only in authorized preparation. The legacy publisher is not a safe substitute.
+
+Use fictional input in security reproductions: match notes and club journal can create device-local JSON, roster and attendance display fictional identities, and budget arithmetic is not real transaction processing. Keep reports private and avoid testing arbitrary external pages.
