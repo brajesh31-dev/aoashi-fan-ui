@@ -36,4 +36,4 @@ Use the accessibility issue form with commit, component, browser, viewport, assi
 
 ## Host-owned markup review
 
-The deferred v0.1.1 candidate contains no HTML, including no accessibility markup. An integrating host must retain explicit field labels, button names, selected/disabled feedback and target IDs from the applicable contract. Five-a-side Board, Roster Filter and Attendance remain source-only. Verify installed runtime with host markup separately; source example accessibility observations do not automatically transfer. Do not describe color-only bib/stripe changes as accessible without checking text feedback.
+The verified v0.1.1 preview contains no HTML, including no accessibility markup. An integrating host must retain explicit field labels, button names, selected/disabled feedback and target IDs from the applicable contract. Five-a-side Board, Roster Filter and Attendance remain source-only. Verify installed runtime with host markup separately; source example accessibility observations do not automatically transfer. Do not describe color-only bib/stripe changes as accessible without checking text feedback.
