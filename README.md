@@ -2,13 +2,15 @@
 
 ![Original unofficial Aoashi-inspired matchday program](art/diary-cover.webp)
 
-**25 independently functional controls · 26 original fan-inspired illustrations · 78 responsive browser cases · 26 local archive installation checks**
+**25 independent native controls · 26 existing source illustrations · 78 baseline responsive browser cases · 26 baseline full-source archive checks**
+
+The case and archive counts describe the implemented baseline suites; they do not imply a fresh run.
 
 [Explore the live gallery](https://brajesh31-dev.github.io/aoashi-fan-ui/) · [Releases](https://github.com/brajesh31-dev/aoashi-fan-ui/releases) · [Packages](https://github.com/brajesh31-dev/aoashi-fan-ui/packages) · [Report an issue](https://github.com/brajesh31-dev/aoashi-fan-ui/issues/new/choose)
 
-A grass-green, indigo, gold and cream matchday program inspired by Aoashi Season 2, featured in [Anime Corner's Fall 2026 rankings](https://animecorner.me/fall-2026-anime-rankings-week-11/). The illustrations are original fan-inspired compositions, not official frames, logos or scripts. The independent, dependency-free panels focus on fictional squad boards, matchday records, imaginary club logistics and decorative designs; no real transactions, live sporting services or external action.
+A grass-green, indigo, gold and cream matchday program inspired by Aoashi Season 2. The illustrations are original fan-inspired compositions, not official frames, logos or scripts. The independent, dependency-free panels focus on fictional squad boards, matchday records, imaginary club logistics and decorative designs; no real transactions, live sporting services or external action.
 
-> **Unofficial fan project.** MIT is for the original software only. Fan illustrations, character and series references are excluded; underlying IP belongs to its respective rights holders. The source and live gallery retain original fan-inspired artwork. The optional registry edition is code-only, with neutral decorative placeholders.
+> **Unofficial fan project.** MIT is for the original software only. Fan illustrations, character and series references are excluded; underlying IP belongs to its respective rights holders. The source gallery retains original fan-inspired artwork. The historical v0.1.0 GitHub release used neutral geometric placeholders and HTML. The proposed v0.1.1 distribution is a separate, deferred original JS/CSS-only candidate: no markup, gallery art, replacement SVGs or neutral illustrated demo package. Five-a-side Board, Roster Filter and Attendance are source-only under this candidate.
 
 ## Table of contents
 
@@ -50,52 +52,49 @@ Navigate to `http://127.0.0.1:8080/`. The standalone panels also work directly f
 
 ## Installation and packages
 
-For the illustrated local archive (not a registry publication), use:
+Three editions must be distinguished. The source checkout has the full illustrated gallery and all 25 controls; it is not a redistributable code-only registry package. The existing v0.1.0 release and 26 confirmed public packages used the historical neutral-geometry/HTML archive design and must not be overwritten or relabeled. The proposed v0.1.1 candidate instead excludes HTML and decorative artwork, including placeholders, and includes only reviewed original JavaScript/CSS runtime, 22 audited exact type-only declarations, code-focused docs/license and necessary packaging metadata. It is not yet staged or published.
 
-```bash
-npm pack . --offline --ignore-scripts --pack-destination .
-npm install --offline ./brajesh31-dev-aoashi-fan-ui-0.1.0.tgz --ignore-scripts
+The narrower candidate currently holds **Five-a-side Board** (named character identities and a CSS artwork atlas reference) and **Roster Filter**, **Attendance** (named character records) outside distribution. The remaining 22 controls plus an umbrella (23 artifacts) are technical candidates subject to exact rights and path review. This does not reduce the 25-control source gallery.
+
+Existing source manifests are private. A local full-source archive check is distinct from publication and includes source artwork; keep those temporary packs private. When an authorized reviewed v0.1.1 archive actually exists, install it in a separate consumer directory using the actual local artifact path, not a registry guess:
+
+```sh
+npm install --offline --ignore-scripts /path/to/reviewed-code-only-archive.tgz
 ```
 
-After the code-only GitHub Packages release is published, authenticate using a classic token with `read:packages` as explained in [Installation](docs/INSTALLATION.md) and use:
-
-```bash
-npm install @brajesh31-dev/aoashi-fan-ui@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-The component commands below target the GitHub registry only, not npmjs.org. They require the corresponding version to have been published. The local illustrated packages continue to work offline. See [package editions](docs/PACKAGES.md) for differences.
+That is a conditional example, not an available file or a permission to pack or publish. No npm staging or submission is currently being performed. See [Installation](docs/INSTALLATION.md), [package editions](docs/PACKAGES.md) and [release boundaries](docs/RELEASE.md).
 
 ## Component catalog
 
-The commands below are for the code-only registry edition **after publication**. Each panel's README also includes an offline archive command and links to its real example, contracts and tests.
+The catalog lists all 25 existing source controls. The distribution identity column is the proposed v0.1.1 package identity for technically eligible candidates, not an install command or proof of availability. Five-a-side Board, Roster Filter and Attendance remain source-only. Chapter READMEs link their independent examples, contracts and tests; older archive/registry instructions refer to the historical edition and do not authorize new publication.
 
-| Original preview | Component | Chapter | Interaction | GitHub Packages install |
+| Original preview | Component | Chapter | Interaction | Proposed v0.1.1 scope |
 | --- | --- | --- | --- | --- |
-| ![Illustration for Five-a-side Board](five-a-side-board/assets/five-a-side-board.webp) | [Five-a-side Board](five-a-side-board/) | Team | Select illustrated squad members, swap positions on a five-a-side field, change formation and undo each tactical board edit. Fictional local board. | `npm install @brajesh31-dev/aoashi-five-a-side-board@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Roster Filter](roster-filter/assets/roster-filter.webp) | [Roster Filter](roster-filter/) | Team | Filter fictional squad members by position and name, showing the matching player count. | `npm install @brajesh31-dev/aoashi-roster-filter@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Role Tally](role-tally/assets/role-tally.webp) | [Role Tally](role-tally/) | Team | Allocate fictional squad role slots with a fixed five-player limit and live counts. | `npm install @brajesh31-dev/aoashi-role-tally@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Substitution Queue](substitution-queue/assets/substitution-queue.webp) | [Substitution Queue](substitution-queue/) | Team | Queue fictional substitutions by player, prioritize a queued name, and complete the first entry. | `npm install @brajesh31-dev/aoashi-substitution-queue@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Station Schedule](station-schedule/assets/station-schedule.webp) | [Station Schedule](station-schedule/) | Team | Schedule imaginary club stations into separate slots; prevent duplicate assignments. | `npm install @brajesh31-dev/aoashi-station-schedule@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Passing Grid](passing-grid/assets/passing-grid.webp) | [Passing Grid](passing-grid/) | Team | Draw decorative linked ball routes between selected points on a fictional field diagram, with undo and reset. | `npm install @brajesh31-dev/aoashi-passing-grid@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Bib Colors](bib-colors/assets/bib-colors.webp) | [Bib Colors](bib-colors/) | Team | Customize two contrasting fictional team bibs and detect matching colors. | `npm install @brajesh31-dev/aoashi-bib-colors@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Scoreboard](scoreboard/assets/scoreboard.webp) | [Scoreboard](scoreboard/) | Matchday | Manage fictional home and away goals, undo a scoring entry and reset the board. | `npm install @brajesh31-dev/aoashi-scoreboard@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Match Clock](match-clock/assets/match-clock.webp) | [Match Clock](match-clock/) | Matchday | Run or pause a local elapsed-time clock, add a manual minute and reset. | `npm install @brajesh31-dev/aoashi-match-clock@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Fixture Calendar](fixture-calendar/assets/fixture-calendar.webp) | [Fixture Calendar](fixture-calendar/) | Matchday | Add a sample fixture with a date and opponent, keep the schedule chronologically sorted, and reject duplicates. | `npm install @brajesh31-dev/aoashi-fixture-calendar@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for League Table](league-table/assets/league-table.webp) | [League Table](league-table/) | Matchday | Sort an imaginary league by points, goals, alphabetical order or goal difference. | `npm install @brajesh31-dev/aoashi-league-table@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Points Calculator](points-calculator/assets/points-calculator.webp) | [Points Calculator](points-calculator/) | Matchday | Calculate league points using sample wins, draws and losses with whole-number validation. | `npm install @brajesh31-dev/aoashi-points-calculator@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Match Notes](match-notes/assets/match-notes.webp) | [Match Notes](match-notes/) | Matchday | Edit fictional match observations in three categories and download a complete local note card. | `npm install @brajesh31-dev/aoashi-match-notes@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Attendance](attendance/assets/attendance.webp) | [Attendance](attendance/) | Clubhouse | Mark the attendance of fictional squad members and report the total. | `npm install @brajesh31-dev/aoashi-attendance@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Equipment Inventory](equipment-inventory/assets/equipment-inventory.webp) | [Equipment Inventory](equipment-inventory/) | Clubhouse | Track fictional available and reserved equipment, with stock limits. | `npm install @brajesh31-dev/aoashi-equipment-inventory@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Rest Table](rest-table/assets/rest-table.webp) | [Rest Table](rest-table/) | Clubhouse | Arrange sample bottle stations among labeled club tables without duplicate table assignment. Logistics only. | `npm install @brajesh31-dev/aoashi-rest-table@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Kit Size Distribution](kit-size-distribution/assets/kit-size-distribution.webp) | [Kit Size Distribution](kit-size-distribution/) | Clubhouse | Adjust counts for imaginary jersey sizes and visualize proportional bars. | `npm install @brajesh31-dev/aoashi-kit-size-distribution@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Travel Packing](travel-packing/assets/travel-packing.webp) | [Travel Packing](travel-packing/) | Clubhouse | Track equipment packed for an imaginary team bus journey. | `npm install @brajesh31-dev/aoashi-travel-packing@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Club Budget](club-budget/assets/club-budget.webp) | [Club Budget](club-budget/) | Clubhouse | Allocate fictional tokens to three club categories and flag an over-budget plan. No actual transactions. | `npm install @brajesh31-dev/aoashi-club-budget@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Team Poster](team-poster/assets/team-poster.webp) | [Team Poster](team-poster/) | Design | Compose a fictional sporting poster with live title, date, contrast and layout choices. | `npm install @brajesh31-dev/aoashi-team-poster@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Field Stripes](field-stripes/assets/field-stripes.webp) | [Field Stripes](field-stripes/) | Design | Generate a decorative field-stripe preview using stripe count and direction. | `npm install @brajesh31-dev/aoashi-field-stripes@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Badge Pattern](badge-pattern/assets/badge-pattern.webp) | [Badge Pattern](badge-pattern/) | Design | Build an abstract 5×5 pixel stitch badge from two original decorative colors and clear the design. | `npm install @brajesh31-dev/aoashi-badge-pattern@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Highlight Arrangement](highlight-arrangement/assets/highlight-arrangement.webp) | [Highlight Arrangement](highlight-arrangement/) | Design | Arrange fictional match-event cards in reading order, move cards up or down and undo changes. | `npm install @brajesh31-dev/aoashi-highlight-arrangement@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Soccer Memory](soccer-memory/assets/soccer-memory.webp) | [Soccer Memory](soccer-memory/) | Design | Match four paired soccer symbols in a keyboard-friendly card game, counting attempts and preserving matches. | `npm install @brajesh31-dev/aoashi-soccer-memory@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Club Journal](club-journal/assets/club-journal.webp) | [Club Journal](club-journal/) | Design | Save dated fictional team journal entries, sort and remove entries, and export an independent JSON archive. | `npm install @brajesh31-dev/aoashi-club-journal@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
+| ![Illustration for Five-a-side Board](five-a-side-board/assets/five-a-side-board.webp) | [Five-a-side Board](five-a-side-board/) | Team | Select illustrated squad members, swap positions on a five-a-side field, change formation and undo each tactical board edit. Fictional local board. | **Source-only (held)** |
+| ![Illustration for Roster Filter](roster-filter/assets/roster-filter.webp) | [Roster Filter](roster-filter/) | Team | Filter fictional squad members by position and name, showing the matching player count. | **Source-only (held)** |
+| ![Illustration for Role Tally](role-tally/assets/role-tally.webp) | [Role Tally](role-tally/) | Team | Allocate fictional squad role slots with a fixed five-player limit and live counts. | `@brajesh31-dev/aoashi-role-tally@0.1.1` — candidate, deferred |
+| ![Illustration for Substitution Queue](substitution-queue/assets/substitution-queue.webp) | [Substitution Queue](substitution-queue/) | Team | Queue fictional substitutions by player, prioritize a queued name, and complete the first entry. | `@brajesh31-dev/aoashi-substitution-queue@0.1.1` — candidate, deferred |
+| ![Illustration for Station Schedule](station-schedule/assets/station-schedule.webp) | [Station Schedule](station-schedule/) | Team | Schedule imaginary club stations into separate slots; prevent duplicate assignments. | `@brajesh31-dev/aoashi-station-schedule@0.1.1` — candidate, deferred |
+| ![Illustration for Passing Grid](passing-grid/assets/passing-grid.webp) | [Passing Grid](passing-grid/) | Team | Draw decorative linked ball routes between selected points on a fictional field diagram, with undo and reset. | `@brajesh31-dev/aoashi-passing-grid@0.1.1` — candidate, deferred |
+| ![Illustration for Bib Colors](bib-colors/assets/bib-colors.webp) | [Bib Colors](bib-colors/) | Team | Customize two contrasting fictional team bibs and detect matching colors. | `@brajesh31-dev/aoashi-bib-colors@0.1.1` — candidate, deferred |
+| ![Illustration for Scoreboard](scoreboard/assets/scoreboard.webp) | [Scoreboard](scoreboard/) | Matchday | Manage fictional home and away goals, undo a scoring entry and reset the board. | `@brajesh31-dev/aoashi-scoreboard@0.1.1` — candidate, deferred |
+| ![Illustration for Match Clock](match-clock/assets/match-clock.webp) | [Match Clock](match-clock/) | Matchday | Run or pause a local elapsed-time clock, add a manual minute and reset. | `@brajesh31-dev/aoashi-match-clock@0.1.1` — candidate, deferred |
+| ![Illustration for Fixture Calendar](fixture-calendar/assets/fixture-calendar.webp) | [Fixture Calendar](fixture-calendar/) | Matchday | Add a sample fixture with a date and opponent, keep the schedule chronologically sorted, and reject duplicates. | `@brajesh31-dev/aoashi-fixture-calendar@0.1.1` — candidate, deferred |
+| ![Illustration for League Table](league-table/assets/league-table.webp) | [League Table](league-table/) | Matchday | Sort an imaginary league by points, goals, alphabetical order or goal difference. | `@brajesh31-dev/aoashi-league-table@0.1.1` — candidate, deferred |
+| ![Illustration for Points Calculator](points-calculator/assets/points-calculator.webp) | [Points Calculator](points-calculator/) | Matchday | Calculate league points using sample wins, draws and losses with whole-number validation. | `@brajesh31-dev/aoashi-points-calculator@0.1.1` — candidate, deferred |
+| ![Illustration for Match Notes](match-notes/assets/match-notes.webp) | [Match Notes](match-notes/) | Matchday | Edit fictional match observations in three categories and download a complete local note card. | `@brajesh31-dev/aoashi-match-notes@0.1.1` — candidate, deferred |
+| ![Illustration for Attendance](attendance/assets/attendance.webp) | [Attendance](attendance/) | Clubhouse | Mark the attendance of fictional squad members and report the total. | **Source-only (held)** |
+| ![Illustration for Equipment Inventory](equipment-inventory/assets/equipment-inventory.webp) | [Equipment Inventory](equipment-inventory/) | Clubhouse | Track fictional available and reserved equipment, with stock limits. | `@brajesh31-dev/aoashi-equipment-inventory@0.1.1` — candidate, deferred |
+| ![Illustration for Rest Table](rest-table/assets/rest-table.webp) | [Rest Table](rest-table/) | Clubhouse | Arrange sample bottle stations among labeled club tables without duplicate table assignment. Logistics only. | `@brajesh31-dev/aoashi-rest-table@0.1.1` — candidate, deferred |
+| ![Illustration for Kit Size Distribution](kit-size-distribution/assets/kit-size-distribution.webp) | [Kit Size Distribution](kit-size-distribution/) | Clubhouse | Adjust counts for imaginary jersey sizes and visualize proportional bars. | `@brajesh31-dev/aoashi-kit-size-distribution@0.1.1` — candidate, deferred |
+| ![Illustration for Travel Packing](travel-packing/assets/travel-packing.webp) | [Travel Packing](travel-packing/) | Clubhouse | Track equipment packed for an imaginary team bus journey. | `@brajesh31-dev/aoashi-travel-packing@0.1.1` — candidate, deferred |
+| ![Illustration for Club Budget](club-budget/assets/club-budget.webp) | [Club Budget](club-budget/) | Clubhouse | Allocate fictional tokens to three club categories and flag an over-budget plan. No actual transactions. | `@brajesh31-dev/aoashi-club-budget@0.1.1` — candidate, deferred |
+| ![Illustration for Team Poster](team-poster/assets/team-poster.webp) | [Team Poster](team-poster/) | Design | Compose a fictional sporting poster with live title, date, contrast and layout choices. | `@brajesh31-dev/aoashi-team-poster@0.1.1` — candidate, deferred |
+| ![Illustration for Field Stripes](field-stripes/assets/field-stripes.webp) | [Field Stripes](field-stripes/) | Design | Generate a decorative field-stripe preview using stripe count and direction. | `@brajesh31-dev/aoashi-field-stripes@0.1.1` — candidate, deferred |
+| ![Illustration for Badge Pattern](badge-pattern/assets/badge-pattern.webp) | [Badge Pattern](badge-pattern/) | Design | Build an abstract 5×5 pixel stitch badge from two original decorative colors and clear the design. | `@brajesh31-dev/aoashi-badge-pattern@0.1.1` — candidate, deferred |
+| ![Illustration for Highlight Arrangement](highlight-arrangement/assets/highlight-arrangement.webp) | [Highlight Arrangement](highlight-arrangement/) | Design | Arrange fictional match-event cards in reading order, move cards up or down and undo changes. | `@brajesh31-dev/aoashi-highlight-arrangement@0.1.1` — candidate, deferred |
+| ![Illustration for Soccer Memory](soccer-memory/assets/soccer-memory.webp) | [Soccer Memory](soccer-memory/) | Design | Match four paired soccer symbols in a keyboard-friendly card game, counting attempts and preserving matches. | `@brajesh31-dev/aoashi-soccer-memory@0.1.1` — candidate, deferred |
+| ![Illustration for Club Journal](club-journal/assets/club-journal.webp) | [Club Journal](club-journal/) | Design | Save dated fictional team journal entries, sort and remove entries, and export an independent JSON archive. | `@brajesh31-dev/aoashi-club-journal@0.1.1` — candidate, deferred |
 
 ## Embedding and examples
 
@@ -125,9 +124,23 @@ tools/                                   # browser, static, pack and security va
 
 The gallery's iframe loads local component pages; component source uses native DOM APIs and CSS. There are zero runtime npm dependencies. Only the browser-test runtime uses version-locked development tooling.
 
+```mermaid
+flowchart LR
+  A[Gallery search and chapter filters] --> B[One local iframe]
+  B --> C[Standalone DOM and native inputs]
+  C --> D[Local model and validation]
+  D --> E[Text, generated rows, CSS and SVG feedback]
+  D --> F[Explicit local JSON download]
+  G[Source artwork] --> B
+  G --> H[Five-a-side portrait atlas]
+  H --> E
+```
+
+No shared component store or network data service exists. The baseline scripts are document-level IIFEs, not ES module imports, React components or factory constructors. The type files describe selector, scenario and fixture contracts, not exported runtime methods or custom event payloads. Keep one compatible document root; duplicate document-wide IDs and shared CSS can conflict. A compatible host-supplied markup fixture is necessary for the proposed JS/CSS-only archives.
+
 ## Accessibility and privacy
 
-Native labels and controls, keyboard-accessible interactions, visible focus treatment, reduced-motion support and responsive panels are checked at 930, 390, and 320 CSS pixels. Component-specific [accessibility review guides](five-a-side-board/docs/accessibility.md) document the actual controls and feedback. No blanket accessibility certification is asserted.
+The baseline uses native labels and controls, keyboard-accessible interactions, visible focus treatment and reduced-motion support. Its suite defines responsive checks at 930, 390, and 320 CSS pixels; this documentation update is not a fresh accessibility audit. Component-specific [accessibility review guides](five-a-side-board/docs/accessibility.md) document the actual controls and feedback. No blanket accessibility certification is asserted.
 
 No tracking, service calls, sign-in, external posting or database is required. Fictional state remains in the page; explicitly downloading an export creates a local file. Do not use the demos to store personal or sensitive information. See [privacy](docs/PRIVACY.md).
 
@@ -137,9 +150,8 @@ No tracking, service calls, sign-in, external posting or database is required. F
 npm test                             # structural and component contract checks
 npm run test:security                # local source/manifest safeguards
 npm run test:pack                    # clean offline installation of 26 source archives
-npm ci --prefix tools/test-runtime --ignore-scripts
-tools/test-runtime/node_modules/.bin/playwright install --only-shell chromium
-export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
+ # Use an already available compatible Playwright/Chromium runtime
+# Set PLAYWRIGHT_MODULE to its installed module path if required
 npm run test:browser                 # 78 actual cases at three viewport widths
 npm run test:examples                # executable fixture-driven embedding checks
 ```
@@ -151,7 +163,7 @@ npm run test:examples                # executable fixture-driven embedding check
 - [Changelog](CHANGELOG.md) · [release process](docs/RELEASE.md) · [package editions](docs/PACKAGES.md)
 - [Security policy](SECURITY.md) · [threat model](docs/THREAT_MODEL.md) · [dependency update policy](docs/DEPENDENCIES.md)
 
-Pages publishes only after integrity and browser checks. A manually dispatched release workflow builds code-only, checksummed archives; a separate manual GitHub Packages workflow publishes only staged registry packages after checks. Nothing is published automatically to the public npm registry.
+Pages verification retains source/browser/examples and SEO evidence; premium source checks are separate. The historical neutral stage script is local-only legacy tooling and its publisher must not be invoked. The revised packages workflow performs offline archive/installed-native-browser validation across three scope variants while retaining the locked runtime audit. The revised manual release workflow requires the exact SHA and is GitHub-only for 23 v0.1.1 previews. These planned validation paths do not authorize npm staging, registry polling or publication; those remain deferred.
 
 ## Contribute and license
 
@@ -175,7 +187,7 @@ Scoreboard tracks events and derives score from them. Match Clock computes local
 
 ### Integration and archive workflow
 
-Every component README links detailed guides, fixture-backed examples, typed selectors, independent interaction tests and static contract. Serve complete relative HTML/CSS/JS layout on loopback HTTP to run examples; avoid importing browser scripts as framework modules. Illustrated archives may be packed locally and require no network. Neutral package substitutes fan art with original geometric decoration and preserves runtime interaction. GitHub Packages commands describe intended versions, not confirmed availability. No public npm registry.
+Every component README links detailed guides, fixture-backed examples, typed selectors, independent interaction tests and static contract. Serve complete relative HTML/CSS/JS layout on loopback HTTP to run examples; avoid importing browser scripts as framework modules. Illustrated archives may be packed locally and require no network. The historical v0.1.0 neutral archive substituted fan art with original geometric decoration. The proposed v0.1.1 candidate instead contains no HTML or decorative imagery. Host-supplied original or properly licensed markup/art is required. Five-a-side Board, Roster Filter and Attendance are held source-only. No current registry availability claim or public npm submission is made.
 
 Consult [packages](docs/PACKAGES.md), [release](docs/RELEASE.md) and [security](SECURITY.md). Match Notes and Club Journal download JSON explicitly, with no automatic uploads or imports. Do not enter personal names, health details or real match data into a public bug reproduction.
 
@@ -183,7 +195,7 @@ Consult [packages](docs/PACKAGES.md), [release](docs/RELEASE.md) and [security](
 
 Try gallery search/filter and preview at 930, 390 and 320 CSS pixels. At each width use keyboard and mouse and verify text, focus and disabled/invalid state. A visually polished component can contain incorrect model transitions, so test observable events rather than screenshots alone. Static contracts record actual selectors, manifest, fixture, tokens and asset paths. Independent browser tests exercise real logic, while examples drive native events within local iframes.
 
-Clean package checks pack and install offline with scripts disabled and validate source and developer artifacts. Neutral edition has separate browser/archive tests. Pages assembly contains 205 intentional runtime/example paths; build then verify example entry points of built directory. The zero production dependency policy isolates the locked development browser. Source scanning/advisory audit are limited evidence rather than proof of permanent security. Use private vulnerability reporting for sensitive defects and report reproducible issue with fictional data, commit, viewport and expected outcome.
+Clean package checks pack and install offline with scripts disabled and validate source and developer artifacts. The historical neutral edition has separate browser/archive tests, which are not evidence for the narrower candidate. Pages assembly contains 205 intentional runtime/example paths; build then verify example entry points of built directory. The zero production dependency policy isolates the locked development browser. Source scanning/advisory audit are limited evidence rather than proof of permanent security. Use private vulnerability reporting for sensitive defects and report reproducible issue with fictional data, commit, viewport and expected outcome.
 
 ### Engineering handbook
 
@@ -194,3 +206,16 @@ Clean package checks pack and install offline with scripts disabled and validate
 - [Maintainers](docs/MAINTAINERS.md), [triage](docs/TRIAGE_RUNBOOK.md), [release](docs/RELEASE.md), [contributing](CONTRIBUTING.md), [support](SUPPORT.md)
 
 This fictional creative matchday program is not an official anime product, live football tool, real training or tactical instruction, medical/hydration guidance, financing service, or sports broadcast. No added music or sound, no external transactions. Existing fan-inspired local illustrations support interaction. Every example is independent and fictional.
+
+
+## Evidence and source-only boundaries for future integrations
+
+| Scope | What to verify | What not to infer |
+|---|---|---|
+| Source gallery (25) | Each existing local document, illustration and fixture resolves; browser tests exercise actual model | A package download, current Pages deployment or unrestricted artwork license |
+| Five-a-side Board, Roster Filter and Attendance | Local existing source behavior and private fixtures; review named identities/art coupling | v0.1.1 distribution eligibility without a separate reviewed adaptation |
+| Remaining 22 candidate controls | Actual original JS/CSS bytes and required compatible native markup; deterministic state tests | A complete illustrated demo from a code-only archive |
+| Candidate umbrella | Exact eligible folder list and offline consumer install; no held code or assets | A 25-control registry bundle or publication |
+| Historical v0.1.0 release + 26 packages | Existing release/tag and package versions remain immutable | Current status of registry visibility or authorization for a new stage |
+
+A source runtime passing an interaction does not prove an installed artifact did. Consumer checks should serve reviewed installed JS/CSS from their actual package paths, use separately authorized local source markup/art only as test fixtures, validate response bytes and fail if a runtime falls back to the source checkout. This distinction matters for generated form controls, named selectors, code-only exclusions and any missing-relative-path regression. Record exact source revision, package identity, artifact digest and actual test scope when evidence becomes available.
