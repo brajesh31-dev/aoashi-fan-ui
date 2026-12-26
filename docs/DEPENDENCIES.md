@@ -12,4 +12,9 @@ The production 26 package manifests intentionally have zero runtime dependency e
 
 When auditing, inspect the actual version and lockfile integrity and use advisory tooling from the official service. A result of zero vulnerabilities at the tested time is a point-in-time observation, not a permanent guarantee. If an advisory is reported, identify affected package/version and actual use; choose a compatible fixed version and update lock with verified integrity. Install locked tooling without scripts and run browser and source/code-only archive checks.
 
-Do not commit local npm cache, node_modules, temporary token config, browser binaries, or build outputs. Current source code-only staging retains no production dependencies. Managed shell download can fail independently of source runtime; record the failure and require CI gate instead of claiming the download succeeded. See [testing](TESTING.md), [threat model](THREAT_MODEL.md) and [triage](TRIAGE_RUNBOOK.md).
+Do not commit local npm cache, node_modules, temporary token config, browser binaries, or build outputs. Proposed code-only candidate must retain no production dependencies; historical staging does not establish its readiness. Managed shell download can fail independently of source runtime; record the failure and require CI gate instead of claiming the download succeeded. See [testing](TESTING.md), [threat model](THREAT_MODEL.md) and [triage](TRIAGE_RUNBOOK.md).
+
+
+## Package-compatibility review
+
+Retain the native no-runtime-dependency policy in the 22 eligible candidate runtimes and umbrella. The exact existing type-only declarations do not introduce a JavaScript dependency. Verify original installed JS/CSS and separate source fixtures; historical neutral edition evidence cannot establish candidate compatibility. No browser installation or public npm staging is requested.
