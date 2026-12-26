@@ -13,16 +13,24 @@ npm pack ./league-table --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-aoashi-league-table-0.1.0.tgz
 ```
 
-For the code-only GitHub Packages edition, see [installation](https://github.com/brajesh31-dev/aoashi-fan-ui/blob/main/docs/INSTALLATION.md). Once published, authenticate and run:
+## Separate software-only v0.1.1 candidate
+
+Historical v0.1.0 source/registry records are unchanged; the new code-only candidate has independent versioning and reviewed exact contents. The planned v0.1.1 payload is exact eligible original JS and CSS, vetted type-only DOM declarations and necessary package metadata and software license/notices. It contains no HTML, source illustrations, neutral artwork, named example fixtures or unrelated assets. Types are structural declarations, not runtime exports; use the published package’s documented `./types` subpath (umbrella by slug) after verifying artifact contents. The consumer supplies compatible authorized DOM markup; do not assume standalone HTML or an importable class. The source and Pages keep their existing illustrations.
+
+After the eligible v0.1.1 GitHub Packages artifact is actually published and its visibility/authentication verified, the conditional command is:
 
 ```sh
-npm install @brajesh31-dev/aoashi-league-table@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/aoashi-league-table@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The HTML, CSS and JS are sibling files. Keep their relative paths and asset directory intact; do not import the script as a framework package. The DOM contract for the sample is in [controls.json](../contracts/controls.json) and [component.d.ts](../types/component.d.ts).
+Public npm preparation is a separate artifact/evidence step; it is not a submission to npmjs.org. Verify actual registry availability and exact artifact integrity; no current publication is asserted.
+
+For the illustrated source, HTML, CSS and JS are sibling files; keep relative paths and original asset directory intact. A software-only package is not this source layout. The script uses its companion DOM; it is not a framework package, custom element or imported runtime class, and dispatches no custom component events. The DOM contract for the sample is in [controls.json](../contracts/controls.json) and [component.d.ts](../types/component.d.ts).
 
 ## Worked integration and source boundaries
 
 Three fixed object rows with name, pts, gf, gd. Sort clone alphabetically by name or descending numeric metric then name tie-breaker. No editing.
 
-Serve the repository via loopback HTTP; open `league-table/examples/` and press Run sample once Ready is shown. The iframe harness dispatches actual native input/change or click events and checks `#summary` for `SORTED BY GF`. A programmatic assignment alone is not an event. Repeat after Reload panel. Installed archives preserve the sibling file layout under `node_modules/@brajesh31-dev/aoashi-league-table`. Keep illustrations in the same asset paths; use neutral code-only edition for software distribution. No actual league data, results submission, export or live standings.
+Serve the repository via loopback HTTP; open `league-table/examples/` and press Run sample once Ready is shown. The iframe harness dispatches actual native input/change or click events and checks `#summary` for `SORTED BY GF`. A programmatic assignment alone is not an event. Repeat after Reload panel. Historical illustrated local source archives preserve the sibling file layout under `node_modules/@brajesh31-dev/aoashi-league-table`. Keep existing illustrations in the same source paths. The v0.1.1 software-only candidate has no HTML or assets; supply independently authorized compatible markup and retain native handlers/disabled states. No actual league data, results submission, export or live standings.
+
+**Integration check:** Sorting numeric columns uses descending values then alphabetical name; the source array remains intact because it sorts a cloned array. The visible summary reports sort key, not actual first team: assert table row contents as well. No refreshed league feed.
