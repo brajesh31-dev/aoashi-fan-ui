@@ -7,3 +7,5 @@ Harassment, threats, discriminatory attacks, personal-information disclosure and
 Report conduct concerns to the repository owner through a private verified GitHub contact route. For security concerns, use SECURITY.md. Maintainers may remove harmful content and restrict abusive participation in accordance with GitHub's policies. Appeals should identify the disputed action without reposting private material.
 
 This policy applies to project participation, issue discussions and contributions.
+
+Contributors should respect anime property and the original-code-only boundary, use fictional test values, and distinguish actual verification from plans. Do not pressure maintainers to publish private records, access tokens, artwork or unreviewed packages. Keep security and sensitive rights concerns in an appropriate private reporting channel.
