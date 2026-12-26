@@ -65,3 +65,8 @@ Expected: ADD TITLE at #summary. Read the [component walkthrough](../match-notes
 ## Review
 
 Distinguish derived counts from mutation, validation failure from empty state and sort from deletion. Check labels, disabled actions and responsive output. Read [testing](TESTING.md), [accessibility](ACCESSIBILITY.md) and [architecture](ARCHITECTURE.md).
+
+
+## Host integration boundary
+
+These are source-gallery exercises; the proposed JS/CSS-only candidate contains neither executable example HTML nor imagery. A compatible host fixture would need native control fields and installed runtime provenance checked independently. Matchday examples have no live match feed, actual fixture service or athlete monitoring.
