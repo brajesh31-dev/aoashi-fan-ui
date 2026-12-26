@@ -17,4 +17,4 @@ The machine-readable [design tokens](../design/tokens.json) mirror the CSS, so c
 
 Native role selector and search input have labels. Summary counts visible players; no result is expected under incompatible filters. No focusable rows require tracking.
 
-Use the actual properties above as override targets while preserving contrast, text labels, hit area and focus rings. Test the representative sample and extended walkthrough at desktop and narrow widths. Do not represent status using color alone or claim official affiliation. Neutral SVG art replaces fan-inspired WebP in distribution; preserve original source illustration rights notice. No real player database, export or eligibility records.
+Use the actual properties above as override targets while preserving contrast, text labels, hit area and focus rings. Test the representative sample and extended walkthrough at desktop and narrow widths. Do not represent status using color alone or claim official affiliation. Preserve original source illustration rights notice. This chapter is held source-only for the new v0.1.1 code-only distribution. No real player database, export or eligibility records.
