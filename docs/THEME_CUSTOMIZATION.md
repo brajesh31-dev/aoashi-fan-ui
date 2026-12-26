@@ -14,3 +14,8 @@ At 930, 390 and 320 CSS pixels, check keyboard, hover, selected states, disabled
 
 Document old/new properties, component scope and actual screenshots if useful. Run contracts, browser, embedding and archive gates; do not claim accessibility or performance certification.
 
+
+
+## Art and scope boundary
+
+The historical neutral-art v0.1.0 edition and proposed pure-code candidate differ. Do not assume a new package will contain CSS-linked art, HTML or replacement SVG. Five-a-side Board's artwork-linked CSS and named identity model remain source-only along with Roster Filter and Attendance. Customize compatible eligible controls with host-owned native markup and appropriately licensed art; recheck labels, focus, contrast and exact selectors.
