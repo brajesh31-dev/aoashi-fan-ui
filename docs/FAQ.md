@@ -22,7 +22,7 @@ Role Tally disables plus at five slots and minus at zero. Stock Issue stops at z
 
 ## Can I install the artwork from a public npm registry?
 
-The illustrated source manifests are private to protect against accidental registry publishing. Offline local tarballs are tested. Historical v0.1.0 release and package edition used neutral SVGs and HTML. Proposed v0.1.1 is original JS/CSS-only and deferred, with three source-only holds. No new publication, login or submission is requested. See [package editions](PACKAGES.md).
+The illustrated source manifests are private to protect against accidental registry publishing. Offline local tarballs are tested. Historical v0.1.0 release and package edition used neutral SVGs and HTML. Verified GitHub v0.1.1 is an original-code preview with three source-only holds; public npm submission remains deferred. See [package editions](PACKAGES.md).
 
 ## Do tests prove every interaction is accessible and secure?
 
@@ -31,4 +31,4 @@ No. Native control/feedback, viewport and actual interaction tests, static secur
 
 ## Why are three controls missing from the proposed package scope?
 
-Five-a-side Board uses named identities and its CSS portrait atlas; Roster Filter and Attendance contain named character records. They remain working in the 25-control illustrated source but not the deferred v0.1.1 candidate. The other 22 candidates plus umbrella are reviewed independently. The historical v0.1.0 public package versions remain unchanged.
+Five-a-side Board uses named identities and its CSS portrait atlas; Roster Filter and Attendance contain named character records. They remain working in the 25-control illustrated source but not the verified v0.1.1 preview. The other 22 candidates plus umbrella are reviewed independently. The historical v0.1.0 public package versions remain unchanged.
