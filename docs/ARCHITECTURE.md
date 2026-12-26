@@ -4,7 +4,7 @@ The root gallery builds cards from its chapter catalog, filters by category/sear
 
 The independent component manifest points to DOM contracts, design tokens, example and browser test. The root catalog indexes them. Per-component fixture/contract checks catch mismatched IDs, package names, paths and expected state. The browser runner loads each scenario and checks actual control transitions. Examples load a local fixture, interact with native controls and compare output text; they are not replacements for the deeper scenario tests.
 
-Development-only dependencies are version and integrity locked under tools/test-runtime. Pages assembly copies runtime HTML, CSS, JS, art and executable examples. Historical v0.1.0 staging substituted neutral decoration; the deferred v0.1.1 candidate is original JS/CSS only, without HTML/art/neutral SVGs.
+Development-only dependencies are version and integrity locked under tools/test-runtime. Pages assembly copies runtime HTML, CSS, JS, art and executable examples. Historical v0.1.0 staging substituted neutral decoration; the verified v0.1.1 preview is original JS/CSS only, without HTML/art/neutral SVGs.
 
 See [testing](TESTING.md) and [package editions](PACKAGES.md).
 
@@ -49,7 +49,7 @@ Gallery creates a same-origin iframe, panels use relative art paths. Programmati
 
 The umbrella package contains the original gallery and 25 component folders. Each standalone package includes its own source and developer aid allowlist. The locked Playwright toolchain is only used for development and CI, not by the runtime page. The package verifier unpacks and installs each archive in a separate temporary npm cache/install directory to catch omitted paths.
 
-The historical v0.1.0 stage copied source paths, replaced artwork and validated the neutral edition. It is not evidence for deferred v0.1.1. A future authorized candidate must contain approved original JS/CSS and exact type declarations/docs/licenses, omit three held controls and all markup/art/examples, verify installed runtime bytes and execute native actions using independent fixture markup. No current staging is authorized.
+The historical v0.1.0 stage copied source paths, replaced artwork and validated the neutral edition. It is not evidence for the verified v0.1.1 preview. The verified published archives contain approved original JS/CSS and exact type declarations/docs/licenses, omit three held controls and all markup/art/examples, verify installed runtime bytes and execute native actions using independent fixture markup. No public npm staging has occurred.
 
 
 ## Scope for code-only consumers
