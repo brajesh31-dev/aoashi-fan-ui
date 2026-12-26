@@ -24,6 +24,11 @@ For package/CI failures inspect the exact revision, workflow permissions, expect
 
 ## Evidence of resolution
 
-Use one genuine changed path per commit on the repository's single main branch. Test affected controls and the complete regression suite when shared tooling changes. Check static contracts, security, offline archives and stage code-only edition where relevant. Keep detailed notes on actual fixes and limitations. Close a legitimate issue only after its requested change is implemented and verified or it has a substantiated disposition. Do not fabricate issues, approvals, commits or releases.
+Use one genuine changed path per commit on the repository's single main branch. Test affected controls and the complete regression suite when shared tooling changes. Check static contracts, security and legacy local-source archives as applicable; new code-only staging remains deferred. Keep proposed edition checks separate from actual publication approval. Keep detailed notes on actual fixes and limitations. Close a legitimate issue only after its requested change is implemented and verified or it has a substantiated disposition. Do not fabricate issues, approvals, commits or releases.
 
 See [SECURITY](../SECURITY.md), [CONTRIBUTING](../CONTRIBUTING.md), [testing](TESTING.md) and [release](RELEASE.md).
+
+
+## Distribution-specific triage
+
+When an issue concerns release assets, identify which edition it refers to before changing code: historical neutral HTML/art v0.1.0, illustrated source, or proposed v0.1.1 original code-only. Do not apply the old stage tooling to the new candidate. Three source-only held controls remain visible in source. Ask for exact source revision and sanitized archive path/content evidence; no package polling or registry login for the deferred candidate.
