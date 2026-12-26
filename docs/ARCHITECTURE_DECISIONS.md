@@ -20,9 +20,9 @@
 
 **Context:** Original fan-inspired artwork is part of the illustrated gallery but software licensing excludes that art and underlying anime property.
 
-**Decision:** Illustrations remain in the source checkout and verified Pages runtime. All source manifests are private to prevent accidental registry publication. Separate staging replaces WebPs with neutral geometric SVGs, rewrites relative references, validates code-only archive content and digests, and tests staged functionality again. Only explicit GitHub Packages registry and manual release workflows may publish intended code-only assets.
+**Decision:** Illustrations remain in the source checkout and verified Pages runtime. All source manifests are private to prevent accidental registry publication. Historical v0.1.0 staging replaced WebPs with neutral geometry and included HTML. Its release remains unchanged. Proposed deferred v0.1.1 omits markup and art, and holds Five-a-side Board, Roster Filter and Attendance. Future distribution requires reviewed allowlisting and installed-runtime evidence; npm staging/publication is deferred.
 
-**Tradeoffs:** The neutral edition looks different but preserves interaction; local illustrated archive and registry edition have different visual rights boundaries. Automatic GitHub source archives remain associated with public source tags. Do not publish or change package visibility until scope, authentication and quota are verified.
+**Tradeoffs:** The historical neutral edition used a different visual design. The proposed code-only candidate has no visual HTML/asset bundle; hosts must supply compatible independently authorized markup and art. Automatic GitHub source archives remain associated with public source tags. Do not publish or change package visibility until scope, authentication and quota are verified.
 
 ## ADR-04 — verified main and independently reviewable paths
 
@@ -31,3 +31,10 @@
 **Decision:** Preserve prior main history, append actual changed paths, prepare release workflows only after local verification. Deploy Pages only after CI gates. Release and registry are manual, specific, verified operations. Do not generate branches, artificial commits or automated update PRs merely to satisfy a count.
 
 **Tradeoffs:** Many meaningful file paths create long history; exact parent/tree proofs and final CI gate support auditability. No history force-update to reorder prior work. See [contributing](../CONTRIBUTING.md) and [release](RELEASE.md).
+
+
+## ADR-05 — narrower deferred distribution
+
+**Decision:** Keep all historical v0.1.0 release/packages intact, retain full 25-control source gallery, and constrain proposed v0.1.1 to 22 eligible original JS/CSS runtimes and the audited type-only declarations, code-focused docs/licenses and metadata. No markup, gallery, example or decorative asset. Three named-character/art-coupled controls held source-only.
+
+**Tradeoff:** Installed consumers must supply compatible markup and independently licensed art. Native DOM state tests using separately authorized fixture documents prove behavior only when installed runtime bytes and URLs are verified. New staging and publication remain deferred.
