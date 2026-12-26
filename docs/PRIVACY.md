@@ -11,3 +11,8 @@ Match Notes exports title/highlights/next strings; Club Journal exports sorted d
 The gallery and example runner load same-origin local assets and fixtures. Component runtime code has no network API endpoints. This does not imply a host website, browser extension or modified package cannot have its own data handling. When embedding original software retain local paths, inspect your host environment and add your own privacy review for any new persistence or communication. Do not introduce invisible analytics or transmission as a design-only change.
 
 State normally resets on page reload. Local downloaded files remain where the browser stores them; delete them using your browser or filesystem if they contain unwanted text. The repository has no account data removal feature because it does not manage accounts or store server records. See [threat model](THREAT_MODEL.md) and [security policy](../SECURITY.md).
+
+
+## Candidate and fixture separation
+
+The proposed v0.1.1 distribution must exclude HTML, gallery art, examples and held source-only code. Existing fixture tests use invented records; do not package private fixture data or real team lists. Local journal and match-note downloads remain explicit device-side files, not shared records.
