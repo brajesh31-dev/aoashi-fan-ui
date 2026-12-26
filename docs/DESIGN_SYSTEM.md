@@ -2,7 +2,7 @@
 
 The illustrated gallery uses sunlit football club stationery with grass green, indigo, cream and gold accents. Preserve legible text and distinguish action state from visual decoration. Each component's design token file is a snapshot of its actual CSS custom properties; if a CSS update changes a token, update its contract too.
 
-Historical v0.1.0 neutral SVG artwork was a fallback, not fan illustration. Proposed deferred v0.1.1 contains no markup/art or neutral SVG fallback. Hosts supply compatible original markup and appropriately licensed assets; three held components stay source-only.
+Historical v0.1.0 neutral SVG artwork was a fallback, not fan illustration. Verified GitHub v0.1.1 contains no markup/art or neutral SVG fallback. Hosts supply compatible original markup and appropriately licensed assets; three held components stay source-only.
 
 ## Applying actual CSS tokens
 
