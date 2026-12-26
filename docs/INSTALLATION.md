@@ -12,13 +12,13 @@ Try [Five-a-side Board](../five-a-side-board/index.html) as an existing local so
 
 ## Distinct distribution editions
 
-The historical v0.1.0 release and 26 public packages use the prior neutral-geometry/HTML archive design. Preserve them unchanged. The proposed v0.1.1 original-code-only candidate covers 22 eligible controls plus an umbrella; no component HTML, gallery, art, neutral SVG or examples. It includes the reviewed original JS/CSS, existing type-only declarations, code-focused docs/license and package metadata. Actual npm staging and publication remain deferred; do not attempt registry installs for an unconfirmed candidate.
+The historical v0.1.0 release and 26 public packages use the prior neutral-geometry/HTML archive design. Preserve them unchanged. The verified public GitHub v0.1.1 original-code-only preview covers 22 eligible controls plus an umbrella; no component HTML, gallery, art, neutral SVG or examples. It includes the reviewed original JS/CSS, existing type-only declarations, code-focused docs/license and package metadata. Public npm staging and publication remain deferred. Use the explicitly versioned GitHub Packages instructions and standard authentication.
 
 Only after an authorized and reviewed local artifact actually exists, install that exact local file into a separate consumer directory with scripts disabled:
 
     npm install --offline --ignore-scripts /path/to/reviewed-code-only-archive.tgz
 
-This is a conditional placeholder path, not an available file, a registry command or approval to prepare a stage today.
+The local path is an example; use the actual verified tarball from the named GitHub release and [inventory](STAGING-INVENTORY.md).
 
 ## Compatible consumer markup
 
@@ -36,3 +36,7 @@ Installed-package verification should load the exact installed JS/CSS from its a
 - Credentials belong in secure storage, never in source files, examples, screenshots, issue comments or logs.
 
 Development browser tests depend on a separate locked Playwright runtime, not a production panel dependency. Tests requiring an unavailable browser remain pending rather than triggering installation workarounds. Read [testing](TESTING.md), [package editions](PACKAGES.md), [theme customization](THEME_CUSTOMIZATION.md) and [tutorials](TUTORIAL_TEAM.md).
+
+## Verified v0.1.1 GitHub preview
+
+The [exact distribution inventory](STAGING-INVENTORY.md) records 23 verified new GitHub package versions and named releases (22 controls and umbrella), all 69 release attachment digests and sizes, 69 offline archive installs, 396 installed source/type byte comparisons and 597 installed export resolutions. The historical v0.1.0 release and all 26 public package versions remain unchanged. Five-a-side Board, Roster Filter and Attendance have no v0.1.1 version. All 51 live canonical Pages routes and the robots sitemap were verified. Public npm staging for the 46 ready archives and direct CDN verification remain deferred.
