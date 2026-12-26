@@ -4,7 +4,7 @@ Mark the attendance of fictional squad members and report the total.
 
 Open index.html directly or serve this folder. No runtime dependencies; local only. Original generated fan-inspired illustration; this unofficial project is not endorsed by rights holders. MIT covers original software, not anime IP or third-party artwork. Fictional soccer club only.
 
-Install an existing local archive: `npm install --offline ./brajesh31-dev-aoashi-attendance-0.1.0.tgz`.
+For the historical illustrated local v0.1.0 archive (if already available): `npm install --offline ./brajesh31-dev-aoashi-attendance-0.1.0.tgz`.
 
 ## Examples, tests and contracts
 
@@ -13,13 +13,13 @@ Install an existing local archive: `npm install --offline ./brajesh31-dev-aoashi
 - [Data contract](docs/data-contract.md) · [troubleshooting](docs/troubleshooting.md)
 - [Behavioral browser test](tests/interaction.cjs) · [contract test](tests/contract.test.cjs)
 
-The intended code-only GitHub Packages installation command, **after publication** and [authentication](https://github.com/brajesh31-dev/aoashi-fan-ui/blob/main/docs/INSTALLATION.md):
+Historical v0.1.0 GitHub Packages reference (availability must be independently confirmed; this is not new v0.1.1 release guidance), with [authentication](https://github.com/brajesh31-dev/aoashi-fan-ui/blob/main/docs/INSTALLATION.md):
 
 ```sh
 npm install @brajesh31-dev/aoashi-attendance@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The code-only edition ships neutral decoration instead of anime fan illustrations; source and Pages retain the original fan-inspired art with the existing rights notice.
+The original Attendance runtime itself contains five existing character-name labels; excluding gallery artwork does not remove those references from executable bytes. The historical illustrated v0.1.0 source and archive remain unchanged. Exact JS/CSS v0.1.1 distribution requires separate rights-scope review for these embedded labels; no new package is asserted here. MIT does not grant rights to anime IP, names or artwork. No public npm submission or registry publication is claimed.
 
 ## Component model and actual behavior
 
@@ -33,6 +33,6 @@ The standalone page retains state only in the current document. The independentl
 
 ### Accessibility and limitations
 
-Wrapping native labels allow click and Space; meter and visible text show count. Names are fictional samples only.
+Wrapping native labels allow click and Space; meter and visible text show count. The original executable includes fixed anime character-reference labels; no personal attendance data or licensing grant is implied.
 
 No records, personal data processing or export. See [data contract](docs/data-contract.md) for logical state and [integration](docs/integration.md) to embed. Always re-run the real browser scenario after modifying source markup, selectors, default options or styling.
