@@ -20,7 +20,7 @@
 
 **Context:** Original fan-inspired artwork is part of the illustrated gallery but software licensing excludes that art and underlying anime property.
 
-**Decision:** Illustrations remain in the source checkout and verified Pages runtime. All source manifests are private to prevent accidental registry publication. Historical v0.1.0 staging replaced WebPs with neutral geometry and included HTML. Its release remains unchanged. Proposed deferred v0.1.1 omits markup and art, and holds Five-a-side Board, Roster Filter and Attendance. Future distribution requires reviewed allowlisting and installed-runtime evidence; npm staging/publication is deferred.
+**Decision:** Illustrations remain in the source checkout and verified Pages runtime. All source manifests are private to prevent accidental registry publication. Historical v0.1.0 staging replaced WebPs with neutral geometry and included HTML. Its release remains unchanged. Verified GitHub v0.1.1 omits markup and art, and holds Five-a-side Board, Roster Filter and Attendance. Future distribution requires reviewed allowlisting and installed-runtime evidence; npm staging/publication is deferred.
 
 **Tradeoffs:** The historical neutral edition used a different visual design. The proposed code-only candidate has no visual HTML/asset bundle; hosts must supply compatible independently authorized markup and art. Automatic GitHub source archives remain associated with public source tags. Do not publish or change package visibility until scope, authentication and quota are verified.
 
