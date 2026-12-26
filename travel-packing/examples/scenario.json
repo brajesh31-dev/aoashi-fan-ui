@@ -5,7 +5,7 @@
   "actions": [
     {
       "kind": "click",
-      "selector": "#list input:first-of-type"
+      "selector": "#list label:first-child input"
     },
     {
       "kind": "click",
