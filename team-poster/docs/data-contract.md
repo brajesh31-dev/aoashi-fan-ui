@@ -20,6 +20,10 @@ Initial summary: **POSTER READY**. The source uses ephemeral local page state. D
 
 The executable example expects `#title-out` to become `Friendly Cup`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
 
+## Source-specific integration caveats
+
+The preview stores style selection as data-style and applies existing CSS; there is no contrast computation or contrast pass/fail assertion. It copies raw title and date as text, while Ready requires title.trim() nonempty and any nonempty supported native date value. A whitespace title can be visible but yields INCOMPLETE.
+
 ## State transitions and invariants
 
 Title/date strings mirrored using textContent; style sets data-style. Ready requires trimmed title and nonempty date. Inputs update preview immediately.
