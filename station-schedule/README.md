@@ -4,7 +4,7 @@ Schedule imaginary club stations into separate slots; prevent duplicate assignme
 
 Open index.html directly or serve this folder. No runtime dependencies; local only. Original generated fan-inspired illustration; this unofficial project is not endorsed by rights holders. MIT covers original software, not anime IP or third-party artwork. Fictional soccer club only.
 
-Install an existing local archive: `npm install --offline ./brajesh31-dev-aoashi-station-schedule-0.1.0.tgz`.
+Install an existing historical illustrated local source archive (not the new code-only payload): `npm install --offline ./brajesh31-dev-aoashi-station-schedule-0.1.0.tgz`.
 
 ## Examples, tests and contracts
 
@@ -13,17 +13,25 @@ Install an existing local archive: `npm install --offline ./brajesh31-dev-aoashi
 - [Data contract](docs/data-contract.md) · [troubleshooting](docs/troubleshooting.md)
 - [Behavioral browser test](tests/interaction.cjs) · [contract test](tests/contract.test.cjs)
 
-The intended code-only GitHub Packages installation command, **after publication** and [authentication](https://github.com/brajesh31-dev/aoashi-fan-ui/blob/main/docs/INSTALLATION.md):
+## Separate v0.1.1 distribution boundary
+
+Historical v0.1.0 source/registry records are unchanged; the new code-only candidate has independent versioning and reviewed exact contents. The planned v0.1.1 payload is exact eligible original JS and CSS, vetted type-only DOM declarations and necessary package metadata and software license/notices. It contains no HTML, source illustrations, neutral artwork, named example fixtures or unrelated assets. Types are structural declarations, not runtime exports; use the published package’s documented `./types` subpath (umbrella by slug) after verifying artifact contents. The consumer supplies compatible authorized DOM markup; do not assume standalone HTML or an importable class. The source and Pages keep their existing illustrations.
+
+After the eligible v0.1.1 GitHub Packages artifact is actually published and its visibility/authentication verified, the conditional command is:
 
 ```sh
-npm install @brajesh31-dev/aoashi-station-schedule@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/aoashi-station-schedule@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The code-only edition ships neutral decoration instead of anime fan illustrations; source and Pages retain the original fan-inspired art with the existing rights notice.
+Public npm preparation is a separate artifact/evidence step; it is not a submission to npmjs.org. Verify actual registry availability and exact artifact integrity; no current publication is asserted.
 
 ## Component model and actual behavior
 
 Object keyed by three fixed slots 09:00, 09:15, 09:30, values station names. Reject occupied time or duplicate station, then Remove deletes assignment.
+
+### Source-specific boundary and state detail
+
+The fixed three time labels are decorative model keys; no timezone, date, appointment or actual booking exists. Remove deletes only that slot and frees its station. A prior rejection status may persist during subsequent valid changes; inspect current count and slot rows.
 
 ### Worked walkthrough
 
