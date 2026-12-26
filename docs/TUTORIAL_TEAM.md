@@ -75,3 +75,8 @@ Expected: MATCHING COLORS at #summary. Read the [component walkthrough](../bib-c
 ## Review
 
 Distinguish derived counts from mutation, validation failure from empty state and sort from deletion. Check labels, disabled actions and responsive output. Read [testing](TESTING.md), [accessibility](ACCESSIBILITY.md) and [architecture](ARCHITECTURE.md).
+
+
+## Source tutorial boundary
+
+The Board, Roster Filter and Attendance are retained original source tutorials and are held outside proposed v0.1.1. Run these examples from the authorized checkout. They contain fictional named squad models, not actual club decisions; do not copy their held runtime or artwork into a proposed code-only package. Other team examples remain independent and do not share the Board's state.
