@@ -17,6 +17,10 @@ Initial summary: **0/25 STITCHES**. The source uses ephemeral local page state. 
 
 The executable example expects `#summary` to become `2/25 STITCHES`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
 
+## Source-specific integration caveats
+
+A stitch click writes the selected token rather than toggling it; choosing an identical nonempty token leaves count unchanged. Empty is an explicit brush option. No aria-pressed state is claimed because named labels and data-color describe the actual three-state cell. Each click focuses the rebuilt corresponding stitch; Clear resets tokens but preserves selected brush.
+
 ## State transitions and invariants
 
 25-entry numeric array zero empty, one gold, two indigo. Clicking a stitch replaces selected index with token; Clear zeros all.
