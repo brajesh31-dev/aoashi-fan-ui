@@ -125,3 +125,8 @@ Expected: 1 ENTRIES at #summary. Read the [component walkthrough](../club-journa
 ## Review
 
 Distinguish derived counts from mutation, validation failure from empty state and sort from deletion. Check labels, disabled actions and responsive output. Read [testing](TESTING.md), [accessibility](ACCESSIBILITY.md) and [architecture](ARCHITECTURE.md).
+
+
+## Source-only and code-only distinction
+
+Attendance remains an existing working source exercise but is held from proposed v0.1.1 due to its named records. Other clubhouse/design runtime candidates still need exact code-only package review. No live club purchases, health guidance, travel booking or personnel data are involved. Host-owned markup and exact installed runtime checks are needed for any future candidate consumption.
