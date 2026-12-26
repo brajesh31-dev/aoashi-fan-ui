@@ -18,6 +18,6 @@ Security checks are a layer of defense, not an assurance of absence of vulnerabi
 
 ## Artifact integrity and scope
 
-Historical v0.1.0 public package versions and release must remain unchanged. Proposed v0.1.1 holds Five-a-side Board (named identities and CSS art atlas), Roster Filter and Attendance (named records), excludes all markup/art/examples, and uses exact audited original JS/CSS, type-only declarations and code-focused metadata/docs. The candidate remains deferred; no registry login, package polling or publication. Review allowlists and installed byte provenance only in authorized preparation. The legacy publisher is not a safe substitute.
+Historical v0.1.0 public package versions and release must remain unchanged. Proposed v0.1.1 holds Five-a-side Board (named identities and CSS art atlas), Roster Filter and Attendance (named records), excludes all markup/art/examples, and uses exact audited original JS/CSS, type-only declarations and code-focused metadata/docs. The exact GitHub version 0.1.1 preview is verified. Public npm remains deferred; no public npm registry login, package polling or submission. Review allowlists and installed byte provenance only in authorized preparation. The legacy publisher is not a safe substitute.
 
 Use fictional input in security reproductions: match notes and club journal can create device-local JSON, roster and attendance display fictional identities, and budget arithmetic is not real transaction processing. Keep reports private and avoid testing arbitrary external pages.
