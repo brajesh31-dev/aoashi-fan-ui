@@ -1,72 +1,38 @@
-# Installation
+# Installation and consumer integration
 
 ## Illustrated source
 
-Clone the public repository and start a local static HTTP server from its root:
+Use an authorized checkout and start a standard-library HTTP server on loopback from the root:
 
-```sh
-git clone https://github.com/brajesh31-dev/aoashi-fan-ui.git
-cd aoashi-fan-ui
-python3 -m http.server 8080 --bind 127.0.0.1
-```
+    python3 -m http.server 8080 --bind 127.0.0.1
 
-Open `http://127.0.0.1:8080`. The default gallery searches and previews independent panels. A component HTML file may also be opened directly; local fixture examples require HTTP. No build step or authentication is required.
+Open http://127.0.0.1:8080/. Search and filter chapters; the preview iframe loads the same standalone document as the chapter link. The local gallery and standalone browser runtime need no build framework, API key or production npm dependency. Keep their existing relative files intact. The example harness loads local JSON and is best used on HTTP rather than file URLs.
 
-For local archives, from the repository root:
+Try [Five-a-side Board](../five-a-side-board/index.html) as an existing local source demo: choose a squad identity, swap positions and undo. Its artwork atlas is a source dependency, not code-package content. Roster Filter and Attendance also remain source-only in the new candidate because of named character records. All 25 source controls stay available.
 
-```sh
-npm pack ./five-a-side-board --offline --ignore-scripts --pack-destination .
-npm install --offline ./brajesh31-dev-aoashi-five-a-side-board-0.1.0.tgz --ignore-scripts
-```
+## Distinct distribution editions
 
-For the umbrella illustrated package replace `./five-a-side-board` with `.` and use the corresponding archive filename.
+The historical v0.1.0 release and 26 public packages use the prior neutral-geometry/HTML archive design. Preserve them unchanged. The proposed v0.1.1 original-code-only candidate covers 22 eligible controls plus an umbrella; no component HTML, gallery, art, neutral SVG or examples. It includes the reviewed original JS/CSS, existing type-only declarations, code-focused docs/license and package metadata. Actual npm staging and publication remain deferred; do not attempt registry installs for an unconfirmed candidate.
 
-## GitHub Packages (code-only edition)
+Only after an authorized and reviewed local artifact actually exists, install that exact local file into a separate consumer directory with scripts disabled:
 
-Only when the release and package version are visible in GitHub, configure npm authentication with a GitHub classic PAT with the minimum `read:packages` permission to your local environment. Do not enter the token in project source or share it. In your user-level npm configuration use an environment-variable reference, not a literal token:
+    npm install --offline --ignore-scripts /path/to/reviewed-code-only-archive.tgz
 
-```ini
-@brajesh31-dev:registry=https://npm.pkg.github.com
-//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}
-```
+This is a conditional placeholder path, not an available file, a registry command or approval to prepare a stage today.
 
-Set NODE_AUTH_TOKEN privately by your normal secret-management approach and run:
+## Compatible consumer markup
 
-```sh
-npm install @brajesh31-dev/aoashi-fan-ui@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-npm install @brajesh31-dev/aoashi-five-a-side-board@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
+The native scripts depend on actual expected DOM IDs and controls; they do not provide a JavaScript import constructor, custom element factory, CustomEvent detail API or documented teardown. Supply compatible host-owned HTML after examining the source chapter and its typed selector contract. Load the stylesheet and script after the expected markup is present. Keep document IDs unique and isolate styles appropriately. Supply original or properly licensed host assets; the candidate has no visual gallery or neutral decorative fallback.
 
-Every component has its exact command in the catalog and its README. Use the installed HTML, CSS and JS together; this is static software, not a framework module with an import API. The registry package contains neutral decorative art; browse Pages for the unofficial illustrated version.
+Installed-package verification should load the exact installed JS/CSS from its actual package paths. Separately authorized source HTML/WebP can serve as isolated local test fixtures without entering the distributed archive. Assert exact runtime URL and bytes, actual native interaction and retained type declaration integrity. A source test is not installed evidence.
 
-[Official authentication details](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-npm-registry).
+## Troubleshooting
 
-## Using a local archive in a separate project
+- Empty gallery: confirm local server root and complete relative chapter directories.
+- Example fixture failure: use HTTP and check local fixture path, script and result text.
+- Unresponsive host control: check required IDs, markup order, native input events and document isolation.
+- Missing art in proposed code-only candidate: expected; host markup/assets are your responsibility. Do not copy held content to work around it.
+- No confirmed artifact available: use authorized source; do not guess registry versions, switch registries or authenticate unnecessarily.
+- Credentials belong in secure storage, never in source files, examples, screenshots, issue comments or logs.
 
-To consume the illustrated source package without a registry, create a separate empty working directory and install the actual archive you prepared with explicit offline flags. Keep your own package.json separate from the source repository. The installed component contains index.html, sibling stylesheet/script, assets, manifest, documentation, examples and contracts. Its JavaScript expects that component's markup; it is not a framework import API. Serve the containing directory over local HTTP when running the example's local JSON fixture.
-
-You can also install the umbrella archive, which includes each named component folder and gallery. Its gallery links expect those folder names. Do not move only a single script or copy one HTML file without relative dependencies.
-
-## Verify and troubleshoot
-
-- Direct standalone HTML should load native runtime and art from relative paths; examples and gallery preview are best tested through HTTP.
-- An output of Expected but no matching model indicates a fixture or source mismatch; compare actual selector value and native event events.
-- Missing image indicates path or package allowlist issue. Inspect installed paths and the appropriate edition; code-only packages intentionally substitute SVG.
-- An npm authentication or version mismatch for GitHub registry does not invalidate offline archives. Verify publication first, then use correct scoped registry authentication.
-- Never request another developer's PAT in an issue report or paste literal tokens in project files. Use authorized local secret storage and the documented registry host.
-
-See [package editions](PACKAGES.md), [theme customization](THEME_CUSTOMIZATION.md), [worked tutorials](TUTORIAL_TEAM.md) and [FAQ](FAQ.md).
-
-## Local example walk-through: from checkout to one component
-
-The shortest working development setup is the original checkout and an HTTP server bound to loopback. After cloning, launch the server from repository root. Navigate to the Five-a-side Board standalone URL, choose Yuma and Swap; Keeper identity changes. Visit its example page, wait for Ready and activate Run sample, which tests a separate clean instance in an iframe. Reload if you repeat it. The gallery preview and example each load independent page state.
-
-If extracting a standalone archive, inspect its installed index.html and retain all relative siblings. For example, the Five-a-side Board's script looks up squad, field, position and status in the companion markup; loading that script into arbitrary unrelated HTML does not expose an exported JavaScript constructor. To embed in a host project without modifying markup, keep the component folder together and use the local iframe pattern in its integration guide.
-
-If importing the umbrella collection, serve its root and retain all component folders. The gallery's chapter records are relative to that root. If running a JSON-backed example off file URLs fails to load its fixture, use HTTP; the underlying standalone HTML remains independent of the JSON fixture.
-
-## Distinguish development and runtime dependencies
-
-Production panels require no npm runtime dependency and install offline from local archives. Browser automation is optional development tooling under tools/test-runtime; its separate locked dependency must be installed from its verified source and managed browser downloaded when available. It is not included as a runtime requirement for gallery visitors. Follow [testing](TESTING.md) for checks and exact limitations if the installer is unavailable.
-
-The code-only GitHub Packages version is not a prerequisite to use the illustrated source. If registry publication or visibility is pending, use the local archive route; do not attempt a different registry host or bypass package authentication.
+Development browser tests depend on a separate locked Playwright runtime, not a production panel dependency. Tests requiring an unavailable browser remain pending rather than triggering installation workarounds. Read [testing](TESTING.md), [package editions](PACKAGES.md), [theme customization](THEME_CUSTOMIZATION.md) and [tutorials](TUTORIAL_TEAM.md).
