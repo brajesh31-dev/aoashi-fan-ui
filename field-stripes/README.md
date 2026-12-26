@@ -4,7 +4,7 @@ Generate a decorative field-stripe preview using stripe count and direction.
 
 Open index.html directly or serve this folder. No runtime dependencies; local only. Original generated fan-inspired illustration; this unofficial project is not endorsed by rights holders. MIT covers original software, not anime IP or third-party artwork. Fictional soccer club only.
 
-Install an existing local archive: `npm install --offline ./brajesh31-dev-aoashi-field-stripes-0.1.0.tgz`.
+For the historical illustrated local v0.1.0 archive (if already available): `npm install --offline ./brajesh31-dev-aoashi-field-stripes-0.1.0.tgz`.
 
 ## Examples, tests and contracts
 
@@ -13,13 +13,13 @@ Install an existing local archive: `npm install --offline ./brajesh31-dev-aoashi
 - [Data contract](docs/data-contract.md) · [troubleshooting](docs/troubleshooting.md)
 - [Behavioral browser test](tests/interaction.cjs) · [contract test](tests/contract.test.cjs)
 
-The intended code-only GitHub Packages installation command, **after publication** and [authentication](https://github.com/brajesh31-dev/aoashi-fan-ui/blob/main/docs/INSTALLATION.md):
+The proposed v0.1.1 JS/CSS-only GitHub Packages installation command, **only after exact approved publication** and [authentication](https://github.com/brajesh31-dev/aoashi-fan-ui/blob/main/docs/INSTALLATION.md):
 
 ```sh
-npm install @brajesh31-dev/aoashi-field-stripes@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/aoashi-field-stripes@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The code-only edition ships neutral decoration instead of anime fan illustrations; source and Pages retain the original fan-inspired art with the existing rights notice.
+The historical illustrated source and its v0.1.0 local archive retain the original fan-inspired art and rights notice. The separate proposed v0.1.1 code-only edition preserves the exact original JS/CSS, audited original type-only declarations and required metadata/license/notices; it excludes HTML, gallery artwork, examples and other source presentation assets. Supply your own compatible DOM skeleton (matching the documented control/output selectors) and independently authorized decoration. The component archive exposes the original DOM script at `.` or `./script.js`, stylesheet at `./style.css`, and type-only selector declarations at `./types`. In the collection archive, the corresponding subpaths are `./field-stripes`, `./field-stripes/style.css` and `./field-stripes/types`. Resolve or serve the script and style in a browser with matching host markup; the type declarations are not a runtime class, constructor, framework export or auto-mount API. This guidance is conditional on verification of the exact approved artifact; no public npm submission or registry publication is claimed.
 
 ## Component model and actual behavior
 
