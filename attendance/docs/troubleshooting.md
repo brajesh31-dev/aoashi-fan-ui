@@ -4,7 +4,7 @@
 
 Expected result: `#summary` contains `5/5 PRESENT`. If it differs, compare the [scenario](../examples/scenario.json) and [initial-state fixture](../tests/fixtures/initial-state.json). Confirm that the expected native form event was dispatched (a programmatic value assignment alone does not fire input/change).
 
-**Illustration missing?** Check that `assets/attendance.webp` exists in the illustrated source checkout; the code-only package intentionally substitutes neutral decoration and uses its own staged asset paths.
+**Illustration missing?** Check that `assets/attendance.webp` exists in the illustrated source checkout; the source includes character-name references in executable code and its illustrated gallery remains separate. No new name-cleared v0.1.1 archive is claimed.
 
 **No export?** If this control supports exporting, confirm the browser permits user-initiated downloads and inspect the download shelf. Never paste real personal information into these fictional demos.
 
